@@ -1,0 +1,171 @@
+[
+ {
+  "gid": "V2A-01",
+  "cls": "TB",
+  "first_frame": 0,
+  "last_frame": 430,
+  "track_ids": [
+   2
+  ],
+  "origin_zone": "KOTAK_AT_START",
+  "exit_zone": "SELATAN",
+  "bbox_first": [
+   287,
+   291,
+   773,
+   540
+  ],
+  "partial": false,
+  "confidence": "high",
+  "notes": "3-axle loaded dump truck (tandem rear) crossing L->R; drives into factory gate/yard top-right, hidden behind orange truck ~f430 (tracker ended f408)."
+ },
+ {
+  "gid": "V2A-02",
+  "cls": "TB",
+  "first_frame": 0,
+  "last_frame": 85,
+  "track_ids": [
+   3
+  ],
+  "origin_zone": "UTARA",
+  "exit_zone": "UTARA",
+  "bbox_first": [
+   2,
+   402,
+   461,
+   822
+  ],
+  "partial": true,
+  "confidence": "low",
+  "notes": "Loaded dump truck, only rear body visible at left edge at start, moving out left; cab never seen so class from body length/tandem (likely TB)."
+ },
+ {
+  "gid": "V2A-03",
+  "cls": "MP",
+  "first_frame": 16,
+  "last_frame": 126,
+  "track_ids": [
+   7,
+   14,
+   24,
+   29
+  ],
+  "origin_zone": "TIMUR",
+  "exit_zone": "TIMUR",
+  "bbox_first": [
+   465,
+   262,
+   560,
+   302
+  ],
+  "partial": false,
+  "confidence": "high",
+  "notes": "Small white light truck/pickup (Suzuki Carry type) emerging behind roadside mound at top-left, moving left, exits frame left ~f126. First seen ~f16; tracker started f40."
+ },
+ {
+  "gid": "V2A-04",
+  "cls": "SM",
+  "first_frame": 46,
+  "last_frame": 92,
+  "track_ids": [],
+  "origin_zone": "TIMUR",
+  "exit_zone": "TIMUR",
+  "bbox_first": [
+   280,
+   255,
+   335,
+   322
+  ],
+  "partial": false,
+  "confidence": "high",
+  "notes": "Motorbike with rider (red/orange jacket) overtaking behind white pickup 7 from f46, exits left ~f92. Never boxed by tracker."
+ },
+ {
+  "gid": "V2A-05",
+  "cls": "KS",
+  "first_frame": 85,
+  "last_frame": 610,
+  "track_ids": [
+   42,
+   56,
+   58
+  ],
+  "origin_zone": "BARAT",
+  "exit_zone": "TIMUR",
+  "bbox_first": [
+   1860,
+   640,
+   1920,
+   780
+  ],
+  "partial": true,
+  "confidence": "high",
+  "notes": "Blue-cab 2-axle dump truck with sand load; enters from right behind gate pole from ~f85 (partially visible), crosses KOTAK, exits left ~f610 (tracker ended f564)."
+ },
+ {
+  "gid": "V2A-06",
+  "cls": "MP",
+  "first_frame": 98,
+  "last_frame": 612,
+  "track_ids": [
+   52,
+   54,
+   67,
+   72,
+   85
+  ],
+  "origin_zone": "BARAT",
+  "exit_zone": "TIMUR",
+  "bbox_first": [
+   1840,
+   790,
+   1920,
+   890
+  ],
+  "partial": true,
+  "confidence": "high",
+  "notes": "White hatchback/MPV, follows blue dump truck from right edge (first partial ~f98), crosses to left, exits left ~f612."
+ },
+ {
+  "gid": "V2A-07",
+  "cls": "MP",
+  "first_frame": 208,
+  "last_frame": 358,
+  "track_ids": [
+   78
+  ],
+  "origin_zone": "SELATAN",
+  "exit_zone": "STILL_IN_ZONE",
+  "bbox_first": [
+   1785,
+   395,
+   1835,
+   445
+  ],
+  "partial": false,
+  "confidence": "low",
+  "notes": "Dark SUV/MPV driving from yard area down toward camera in SELATAN right side (f208-f350); hidden behind orange truck from ~f358 and never seen again before/after truck passes - fate unknown."
+ },
+ {
+  "gid": "V2A-08",
+  "cls": "TB",
+  "first_frame": 308,
+  "last_frame": 675,
+  "track_ids": [
+   88,
+   90,
+   160
+  ],
+  "origin_zone": "BARAT",
+  "exit_zone": "TIMUR",
+  "bbox_first": [
+   1810,
+   540,
+   1920,
+   740
+  ],
+  "partial": true,
+  "confidence": "high",
+  "notes": "Orange cab 3-axle tarp-covered rigid/long truck (tandem rear), enters from right edge ~f308, crosses KOTAK, exits left ~f670."
+ }
+]

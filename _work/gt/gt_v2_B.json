@@ -1,0 +1,183 @@
+[
+ {
+  "gid": "V2B-01",
+  "cls": "SM",
+  "first_frame": 808,
+  "last_frame": 918,
+  "track_ids": [],
+  "origin_zone": "BARAT",
+  "exit_zone": "OUT_OF_VIEW",
+  "bbox_first": [
+   1535,
+   690,
+   1695,
+   775
+  ],
+  "partial": false,
+  "confidence": "high",
+  "notes": "Motorbike with 2 riders (orange jackets) enters bottom-right behind fence/pole, crosses KOTAK, exits left edge TIMUR ~918. Never boxed by tracker."
+ },
+ {
+  "gid": "V2B-02",
+  "cls": "SM",
+  "first_frame": 1017,
+  "last_frame": 1270,
+  "track_ids": [
+   287
+  ],
+  "origin_zone": "TIMUR",
+  "exit_zone": "BARAT",
+  "bbox_first": [
+   5,
+   110,
+   45,
+   170
+  ],
+  "partial": false,
+  "confidence": "high",
+  "notes": "Motorbike enters far-left top road at ~1017 moving right slowly; track 287 only starts 1155; exits into BARAT ~1266-1270."
+ },
+ {
+  "gid": "V2B-03",
+  "cls": "SM",
+  "first_frame": 858,
+  "last_frame": 1140,
+  "track_ids": [
+   270
+  ],
+  "origin_zone": "SELATAN",
+  "exit_zone": "BARAT",
+  "bbox_first": [
+   1100,
+   340,
+   1150,
+   400
+  ],
+  "partial": false,
+  "confidence": "low",
+  "notes": "Rider/scooter emerges from yard gate area ~858, waits at road edge by concrete barrier until ~1100 (hidden by yellow trailer), then rides right (white scooter, trk 270) to BARAT ~1138. first_frame approximate; waiting phase untracked."
+ },
+ {
+  "gid": "V2B-04",
+  "cls": "SM",
+  "first_frame": 1016,
+  "last_frame": 1105,
+  "track_ids": [
+   211
+  ],
+  "origin_zone": "UTARA",
+  "exit_zone": "BARAT",
+  "bbox_first": [
+   0,
+   680,
+   60,
+   780
+  ],
+  "partial": true,
+  "confidence": "high",
+  "notes": "Dark scooter enters bottom-left from UTARA ~1016, crosses KOTAK along fence, exits right/BARAT ~1105."
+ },
+ {
+  "gid": "V2B-05",
+  "cls": "TB",
+  "first_frame": 1028,
+  "last_frame": 1229,
+  "track_ids": [
+   238,
+   251,
+   262
+  ],
+  "origin_zone": "BARAT",
+  "exit_zone": "TIMUR",
+  "bbox_first": [
+   1650,
+   520,
+   1920,
+   740
+  ],
+  "partial": true,
+  "confidence": "high",
+  "notes": "Yellow tractor + long box semi-trailer (tandem/tri-axle rear), BARAT -> KOTAK -> exits left at TIMUR; track IDs split cab/trailer (238,251,262)."
+ },
+ {
+  "gid": "V2B-06",
+  "cls": "KS",
+  "first_frame": 1110,
+  "last_frame": 1270,
+  "track_ids": [
+   278
+  ],
+  "origin_zone": "BARAT",
+  "exit_zone": "TIMUR",
+  "bbox_first": [
+   1700,
+   600,
+   1920,
+   760
+  ],
+  "partial": true,
+  "confidence": "low",
+  "notes": "Red-cab small/medium box truck, 2 axles with dual rear tyres; KS (could be MP if judged small box). Enters from BARAT, exits TIMUR left ~1270."
+ },
+ {
+  "gid": "V2B-07",
+  "cls": "SM",
+  "first_frame": 1221,
+  "last_frame": 1312,
+  "track_ids": [
+   306
+  ],
+  "origin_zone": "BARAT",
+  "exit_zone": "OUT_OF_VIEW",
+  "bbox_first": [
+   1530,
+   670,
+   1680,
+   770
+  ],
+  "partial": false,
+  "confidence": "high",
+  "notes": "Motorbike green jacket enters from BARAT, rides left across KOTAK, exits far left TIMUR ~1312."
+ },
+ {
+  "gid": "V2B-08",
+  "cls": "TB",
+  "first_frame": 1300,
+  "last_frame": 1480,
+  "track_ids": [
+   357
+  ],
+  "origin_zone": "BARAT",
+  "exit_zone": "TIMUR",
+  "bbox_first": [
+   1700,
+   520,
+   1920,
+   760
+  ],
+  "partial": true,
+  "confidence": "low",
+  "notes": "Long rigid tarp-covered (blue/green) truck, front axle + rear tandem visible -> TB; could be KS if only 2 axles. Untracked until 1417; exits left TIMUR ~1480."
+ },
+ {
+  "gid": "V2B-09",
+  "cls": "TB",
+  "first_frame": 1376,
+  "last_frame": 1558,
+  "track_ids": [
+   338,
+   366
+  ],
+  "origin_zone": "TIMUR",
+  "exit_zone": "STILL_IN_ZONE",
+  "bbox_first": [
+   0,
+   65,
+   30,
+   156
+  ],
+  "partial": true,
+  "confidence": "low",
+  "notes": "Cab-over truck with tan/green tank-or-tarp body entering from far left at ~1376, slowly moving right in TIMUR, still in TIMUR at 1558; rear tandem seen (3 axle) -> TB, low conf."
+ }
+]

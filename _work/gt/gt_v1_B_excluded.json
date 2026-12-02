@@ -1,0 +1,46 @@
+[
+ {
+  "track_ids": [
+   3,
+   7,
+   462,
+   532,
+   537,
+   665
+  ],
+  "reason": "parked motorbikes bottom-right (tracks flicker)"
+ },
+ {
+  "track_ids": [
+   468,
+   566,
+   678,
+   737,
+   662
+  ],
+  "reason": "parked tanker trailer in plant yard at far top; never moves"
+ },
+ {
+  "track_ids": [
+   432
+  ],
+  "reason": "spurious yellow box over fence around f780 (no real vehicle)"
+ },
+ {
+  "track_ids": [
+   503,
+   513
+  ],
+  "reason": "bicycle ridden by man in blue shirt (f1122-1214); bicycle not a counted class (also pedestrian/cyclist at left f1360-1375, and cyclist near fence ~f990-1020)"
+ },
+ {
+  "track_ids": [
+   729
+  ],
+  "reason": "2 motorcycles stationary at far-right road edge (x~1790,y~430-480) f1430-1551; waiting riders, not traversing"
+ },
+ {
+  "track_ids": [],
+  "reason": "people walking / pedestrian in front of fence; dark parked vehicles at far-left behind building"
+ }
+]

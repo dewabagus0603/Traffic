@@ -1,0 +1,17 @@
+{
+ "n_images": 178,
+ "per_class_instances": {
+  "SM": 4994,
+  "MP": 1844,
+  "KS": 16,
+  "BB": 201,
+  "TB": 3
+ },
+ "images_with_class": {
+  "SM": 176,
+  "MP": 174,
+  "KS": 14,
+  "BB": 174,
+  "TB": 2
+ }
+}

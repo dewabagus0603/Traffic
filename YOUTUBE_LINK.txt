@@ -1,0 +1,8 @@
+Berikut adalah link referensi vidio untuk computer vision. Lakukan download apabila memungkinkan,
+untuk dilakukan download.
+
+Vidio ini adalah sumber training data atau sample kendaraan yang lewat.
+
+1. https://youtu.be/PaOOhJ27NrA?si=DMrnA5FLpz2ZK3lH
+2. https://youtu.be/-fiqBEPs49U?si=tKs386Jo0ot4-7ZL
+

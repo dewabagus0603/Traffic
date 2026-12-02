@@ -1,0 +1,689 @@
+[
+ {
+  "gid": "V1-01",
+  "cls": "TB",
+  "first_frame": 0,
+  "last_frame": 375,
+  "track_ids": [
+   12,
+   16,
+   49,
+   62,
+   72,
+   126,
+   187
+  ],
+  "origin_zone": "TIMUR",
+  "exit_zone": "UTARA",
+  "bbox_first": [
+   330,
+   300,
+   500,
+   400
+  ],
+  "confidence": "low",
+  "evidence": "f0-90 strip, f244-300 (k2), f310-430 (l1)",
+  "notes": "Brown slatted dump truck queued behind T2, comes toward camera, then down-left; track 126 last [0,363,456,644] f348; hidden by sand truck+tree f340-370; leaves left edge at y~600-650 (KOTAK/UTARA border). Origin TIMUR (hidden at f0, partial); axles not visible, long bed => TB."
+ },
+ {
+  "gid": "V1-02",
+  "cls": "TB",
+  "first_frame": 0,
+  "last_frame": 665,
+  "track_ids": [
+   2,
+   194
+  ],
+  "origin_zone": "KOTAK_AT_START",
+  "exit_zone": "SELATAN",
+  "bbox_first": [
+   346,
+   350,
+   762,
+   592
+  ],
+  "confidence": "high",
+  "evidence": "f0,30,60,90; tracks 2,194",
+  "notes": "Brown 3-axle dump T2 moving right along far road; hidden behind green-cab dump f240-330; track 194 at x1180-1400 SELATAN f338-359; last_frame/exit inferred (not re-verified after f360)."
+ },
+ {
+  "gid": "V1-03",
+  "cls": "TB",
+  "first_frame": 0,
+  "last_frame": 725,
+  "track_ids": [
+   1,
+   148,
+   256
+  ],
+  "origin_zone": "TIMUR",
+  "exit_zone": "SELATAN",
+  "bbox_first": [
+   22,
+   266,
+   254,
+   391
+  ],
+  "confidence": "high",
+  "evidence": "f0-725; strips f540-770 (g1)",
+  "notes": "Blue-cab white box truck, 3 axles, creeps right on far road. Disappears behind orange tarp truck (V1 tarp) ~f705; last track 256 f695 at x~1820,y2 551 (KOTAK/SELATAN diagonal). Exit SELATAN inferred (hidden). Track 187 removed (belongs to brown dump V1A-03)."
+ },
+ {
+  "gid": "V1-04",
+  "cls": "TB",
+  "first_frame": 0,
+  "last_frame": 870,
+  "track_ids": [
+   4,
+   66,
+   127,
+   205
+  ],
+  "origin_zone": "KOTAK_AT_START",
+  "exit_zone": "UTARA",
+  "bbox_first": [
+   1274,
+   346,
+   1504,
+   500
+  ],
+  "confidence": "high",
+  "evidence": "f0-870; r1 strip f805-900; i1 f640-780",
+  "notes": "Green-cab high-side dump truck with tandem rear (=V1A-04+V1B-01 merged, same physical truck). Track 205 UTARA@703, ends f828; last part visible behind tree f870. Bottom-centre at f0 (1389,500) marginal KOTAK/SELATAN."
+ },
+ {
+  "gid": "V1-05",
+  "cls": "SM",
+  "first_frame": 55,
+  "last_frame": 150,
+  "track_ids": [],
+  "origin_zone": "UTARA",
+  "exit_zone": "BARAT",
+  "bbox_first": [
+   1085,
+   560,
+   1130,
+   620
+  ],
+  "confidence": "high",
+  "evidence": "j1 f30-195",
+  "notes": "Red-helmet rider on red scooter; first visible f~55-60 above billboard top at x~1107, rides slowly right (~2px/f) to x~1290 @f135, hidden behind sand-truck cab ~f150. Never boxed. Could be slow/standing; kept as moving scooter. || USER CORRECTION 2026-12-02: path UTARA -> BARAT (comes from UTARA behind the billboard, ends in BARAT)."
+ },
+ {
+  "gid": "V1-06",
+  "cls": "SM",
+  "first_frame": 60,
+  "last_frame": 250,
+  "track_ids": [
+   57,
+   108
+  ],
+  "origin_zone": "BARAT",
+  "exit_zone": "OUT_OF_VIEW",
+  "bbox_first": [
+   1840,
+   560,
+   1920,
+   720
+  ],
+  "confidence": "low",
+  "evidence": "j1 f75-195; k1 f195-330; k2 f244-300",
+  "notes": "Dark scooter, white-shirt rider, enters right edge ~f60, rides left (x1617@f90,1520@f105,~880@f195,~550@f240, ~7px/f), disappears behind brown dump truck 72/126 at ~f245 and never re-emerges left of it (not visible f255-300). Annotator exit TIMUR is an unverified inference; bottom contact at f240 (550,~500) is KOTAK."
+ },
+ {
+  "gid": "V1-07",
+  "cls": "TB",
+  "first_frame": 60,
+  "last_frame": 580,
+  "track_ids": [
+   43,
+   150,
+   151,
+   190,
+   233
+  ],
+  "origin_zone": "BARAT",
+  "exit_zone": "UTARA",
+  "bbox_first": [
+   1830,
+   470,
+   1920,
+   700
+  ],
+  "confidence": "high",
+  "evidence": "j1 f30-195; k2 f244-300; track 233 UTARA@416",
+  "notes": "White-cab sand-loaded dump truck, tandem. Enters right edge ~f60 (white cab visible f75-90), exits bottom-left ~f580."
+ },
+ {
+  "gid": "V1-08",
+  "cls": "MP",
+  "first_frame": 105,
+  "last_frame": 470,
+  "track_ids": [
+   67,
+   198,
+   216
+  ],
+  "origin_zone": "TIMUR",
+  "exit_zone": "BARAT",
+  "bbox_first": [
+   571,
+   374,
+   607,
+   437
+  ],
+  "confidence": "high",
+  "evidence": "k1 f195-330, a2 f360-480, v1 f400-440; track 216 BARAT@456",
+  "notes": "Silver MPV on far road moving right; emerges from behind truck R f105; origin TIMUR inferred (first box already marginal KOTAK). Exits right edge into BARAT ~f470."
+ },
+ {
+  "gid": "V1-09",
+  "cls": "MP",
+  "first_frame": 120,
+  "last_frame": 795,
+  "track_ids": [
+   73,
+   393
+  ],
+  "origin_zone": "TIMUR",
+  "exit_zone": "SELATAN",
+  "bbox_first": [
+   0,
+   321,
+   12,
+   351
+  ],
+  "confidence": "low",
+  "evidence": "e1 f500-620; f1 strip f604-796; m1 f715-860; g1 f670-770",
+  "notes": "Dark grey MPV enters left edge f120, crawls right (73 to f588), hidden by dump truck 205 f590-660, re-boxed 393 f663-727 reaching x~1426,y2 545 at ~6.6px/f, then hidden behind orange tarp truck f730-790; not seen after f745. Extrapolated lane y~550 => exits right edge ~f795 (SELATAN far road; BARAT possible). last_frame/exit INFERRED."
+ },
+ {
+  "gid": "V1-10",
+  "cls": "SM",
+  "first_frame": 188,
+  "last_frame": 497,
+  "track_ids": [
+   128,
+   132,
+   143,
+   159,
+   181,
+   244,
+   264
+  ],
+  "origin_zone": "TIMUR",
+  "exit_zone": "BARAT",
+  "bbox_first": [
+   550,
+   385,
+   600,
+   440
+  ],
+  "confidence": "high",
+  "evidence": "k1 f195-330, k2; tracks 143 (f273-382), 244, 264 BARAT@488",
+  "notes": "White-helmet rider on dark scooter creeping right along far road (~2px/f), hidden behind dump truck f390-440, exits right into BARAT ~f497. Origin TIMUR inferred (emerges from behind truck R)."
+ },
+ {
+  "gid": "V1-11",
+  "cls": "MP",
+  "first_frame": 311,
+  "last_frame": 883,
+  "track_ids": [
+   174,
+   270,
+   419,
+   433,
+   448
+  ],
+  "origin_zone": "BARAT",
+  "exit_zone": "TIMUR",
+  "bbox_first": [
+   1755,
+   589,
+   1918,
+   691
+  ],
+  "confidence": "high",
+  "evidence": "h1 f560-632; i1; f1 strip f716-796; r1; tracks 419 TIMUR@791, 448 left edge f863-883",
+  "notes": "Teal/blue minivan (=V1A-08 + V1B-02 same vehicle) enters right edge f311, drives left along road, exits left edge ~f883 via TIMUR."
+ },
+ {
+  "gid": "V1-12",
+  "cls": "SM",
+  "first_frame": 430,
+  "last_frame": 504,
+  "track_ids": [],
+  "origin_zone": "BARAT",
+  "exit_zone": "OUT_OF_VIEW",
+  "bbox_first": [
+   1780,
+   650,
+   1900,
+   740
+  ],
+  "confidence": "low",
+  "evidence": "d1 f425-560",
+  "notes": "Cream scooter blue-shirt rider enters right edge ~f430 on near lane in front of fence, rides left, hidden behind billboard ~f504. Never boxed. Fate after billboard unobservable (near lane blocked by dump truck 205/291 f525-780)."
+ },
+ {
+  "gid": "V1-13",
+  "cls": "SM",
+  "first_frame": 504,
+  "last_frame": 596,
+  "track_ids": [],
+  "origin_zone": "SELATAN",
+  "exit_zone": "TIMUR",
+  "bbox_first": [
+   610,
+   385,
+   650,
+   420
+  ],
+  "confidence": "low",
+  "evidence": "e1 f500-620 strip",
+  "notes": "Small dark moto on far road moving LEFT (~5px/f): x~458@f536, ~175@f584, hidden behind left pole/signboard ~f592. Hidden behind grey MPV and V1-01 truck before f528, so origin SELATAN is inferred only. DISTINCT from the bike moving RIGHT (V1A-16): different direction, V1A-16 enters at left x~30-200 at f602 and keeps 6.8px/f rightwards."
+ },
+ {
+  "gid": "V1-14",
+  "cls": "SM",
+  "first_frame": 516,
+  "last_frame": 600,
+  "track_ids": [
+   294,
+   309,
+   313,
+   317
+  ],
+  "origin_zone": "BARAT",
+  "exit_zone": "OUT_OF_VIEW",
+  "bbox_first": [
+   1820,
+   640,
+   1920,
+   740
+  ],
+  "confidence": "high",
+  "evidence": "d1 f520-560; h1 f560-608 (track 309)",
+  "notes": "White/cream scooter, dark-clothed rider, enters right edge ~f516, rides left along near lane (x1640@560), hidden behind billboard ~f596-600. Exit unobservable."
+ },
+ {
+  "gid": "V1-15",
+  "cls": "TB",
+  "first_frame": 588,
+  "last_frame": 1550,
+  "track_ids": [
+   373,
+   377,
+   382,
+   424,
+   483,
+   511,
+   577,
+   719
+  ],
+  "origin_zone": "BARAT",
+  "exit_zone": "SELATAN",
+  "bbox_first": [
+   1830,
+   500,
+   1920,
+   690
+  ],
+  "confidence": "high",
+  "evidence": "h1 f560-632; g1 f670-770; m1 f715-860; s2 f750-1080; s3 f1110-1550",
+  "notes": "Orange-cab blue-tarp truck, 3 axles (tandem rear). Enters right edge ~f588 (BARAT), drives left through KOTAK, turns up to plant gate road ~f900-960, then creeps RIGHT along the far road in front of the yard tanker (x~1170@f1110, ~1400@f1360, ~1540@f1550) and is still visible at f1550. Track 719 (cls car f1506-1544) is this truck in SELATAN. Resolves conflict 1: origin BARAT, exit SELATAN (not STILL_IN_ZONE, not OUT_OF_VIEW)."
+ },
+ {
+  "gid": "V1-16",
+  "cls": "SM",
+  "first_frame": 602,
+  "last_frame": 800,
+  "track_ids": [],
+  "origin_zone": "TIMUR",
+  "exit_zone": "SELATAN",
+  "bbox_first": [
+   160,
+   385,
+   215,
+   425
+  ],
+  "confidence": "low",
+  "evidence": "f1 strip f604-796; u1 f780-895",
+  "notes": "Dark moto rider moving RIGHT along far road (x~480@f668, 590@f684, 700@f700, 930@f732, 1100@f764, 1233@f780, 1281@f790), enters at left under signboard ~f602. Disappears behind orange tarp truck cab ~f800 at x~1300,y~420 (SELATAN wedge); not seen right of truck f830-895, probably turned to plant gate road. Distinct from V1A-15."
+ },
+ {
+  "gid": "V1-17",
+  "cls": "SM",
+  "first_frame": 686,
+  "last_frame": 758,
+  "track_ids": [
+   418
+  ],
+  "origin_zone": "KOTAK",
+  "exit_zone": "TIMUR",
+  "bbox_first": [
+   440,
+   420,
+   490,
+   478
+  ],
+  "confidence": "low",
+  "evidence": "c3,c4,c5,f1 strips f660-796",
+  "notes": "NEW (missed by both annotators): two small scooters with riders side by side moving LEFT on far road, emerge from behind dump truck 205 bed at x~580,f684-700, x~460/550@f700, 360/405@f716, 260/290@f732, ~155@f748, gone ~f758 via TIMUR left edge. Gid is the lead scooter (track 418 f724-733 cls car)."
+ },
+ {
+  "gid": "V1-18",
+  "cls": "SM",
+  "first_frame": 688,
+  "last_frame": 760,
+  "track_ids": [],
+  "origin_zone": "KOTAK",
+  "exit_zone": "TIMUR",
+  "bbox_first": [
+   525,
+   420,
+   575,
+   478
+  ],
+  "confidence": "low",
+  "evidence": "c3,c4,c5 strips",
+  "notes": "NEW (missed by both annotators): second scooter of the pair moving left, ~85px right of V1-lead at f700. Could be 1 bike with 2 riders but spacing ~90px => counted as 2 scooters."
+ },
+ {
+  "gid": "V1-19",
+  "cls": "TB",
+  "first_frame": 895,
+  "last_frame": 1205,
+  "track_ids": [
+   450,
+   455,
+   473,
+   474,
+   486
+  ],
+  "origin_zone": "BARAT",
+  "exit_zone": "TIMUR",
+  "bbox_first": [
+   1686,
+   476,
+   1901,
+   692
+  ],
+  "confidence": "high",
+  "evidence": "s2 f750-1080; s9 f1040-1235; track 450 BARAT@901",
+  "notes": "White-cab semi-trailer, long blue flatbed with steel truss (#1). Enters right edge ~f895 at y2~692 => BARAT (not SELATAN), crosses KOTAK leftwards, trailer leaves left ~f1195-1205. Resolves conflict 3."
+ },
+ {
+  "gid": "V1-20",
+  "cls": "TB",
+  "first_frame": 1060,
+  "last_frame": 1320,
+  "track_ids": [
+   490,
+   491,
+   493,
+   496,
+   505,
+   507,
+   508,
+   510
+  ],
+  "origin_zone": "BARAT",
+  "exit_zone": "TIMUR",
+  "bbox_first": [
+   1654,
+   458,
+   1845,
+   693
+  ],
+  "confidence": "high",
+  "evidence": "s2 f1020-1080; s9; s5 f1250-1375; tracks 490 BARAT@1065, 508/510 TIMUR",
+  "notes": "Second white-cab semi-trailer, blue flatbed + steel truss (#2), follows #1 by ~165 frames; enters right edge ~f1060 at y2~693 => BARAT, exits left (TIMUR) creeping, tail leaves ~f1320. Resolves conflict 3."
+ },
+ {
+  "gid": "V1-21",
+  "cls": "SM",
+  "first_frame": 1096,
+  "last_frame": 1135,
+  "track_ids": [],
+  "origin_zone": "TIMUR",
+  "exit_zone": "BARAT",
+  "bbox_first": [
+   715,
+   395,
+   760,
+   445
+  ],
+  "confidence": "high",
+  "evidence": "q1 f1092-1195; s9 f1100",
+  "notes": "Scooter+rider emerges from behind semi #1 trailer end ~f1096 (x~746@f1100, ~840@f1108, fast ~10px/f rightwards), hidden behind semi #2 cab/truss from f~1112; not re-seen. Origin TIMUR inferred (hidden by trailer). || USER CORRECTION 2026-12-02: TIMUR -> BARAT (rider visible entering BARAT at right edge ~t=36 s, behind gate pillars)."
+ },
+ {
+  "gid": "V1-22",
+  "cls": "MP",
+  "first_frame": 1190,
+  "last_frame": 1495,
+  "track_ids": [
+   557,
+   608,
+   626
+  ],
+  "origin_zone": "BARAT",
+  "exit_zone": "TIMUR",
+  "bbox_first": [
+   1700,
+   610,
+   1920,
+   740
+  ],
+  "confidence": "high",
+  "evidence": "s8 f1175-1230; s4; p1 f1385-1452; track 557 TIMUR@1434",
+  "notes": "White/cream van-type minibus (angkot), enters right edge ~f1190 on near lane (BARAT), moves left in front of red tarp truck, exits left ~f1495. Track 626 (car, f1354-1362) is a duplicate ID of the same van."
+ },
+ {
+  "gid": "V1-23",
+  "cls": "SM",
+  "first_frame": 1208,
+  "last_frame": 1250,
+  "track_ids": [
+   528
+  ],
+  "origin_zone": "TIMUR",
+  "exit_zone": "BARAT",
+  "bbox_first": [
+   990,
+   420,
+   1035,
+   470
+  ],
+  "confidence": "low",
+  "evidence": "q2 f1204-1285",
+  "notes": "Scooter with 2 riders moving right across the top of KOTAK (x~890@f1210, 1066@f1228, 1364@f1234, ~10px/f), emerges from behind semi #1 trailer end, hidden behind red tarp truck cab ~f1236. Extrapolated lane slope -> right edge at y~610 => BARAT (inferred; annotator said SELATAN)."
+ },
+ {
+  "gid": "V1-24",
+  "cls": "TB",
+  "first_frame": 1212,
+  "last_frame": 1450,
+  "track_ids": [
+   539,
+   547,
+   642
+  ],
+  "origin_zone": "BARAT",
+  "exit_zone": "TIMUR",
+  "bbox_first": [
+   1444,
+   420,
+   1794,
+   654
+  ],
+  "confidence": "high",
+  "evidence": "s8; s4; s5 f1250-1375; t1 f1270,1330; p1 f1385-1452",
+  "notes": "White-cab orange/red-tarp rigid truck moving LEFT. Enters right edge ~f1212 at y~600 => BARAT. Early part of track 547 (f1278-~1358) is THIS truck; at ~f1358-1365 track 547 jumps to the grey box truck (V1-grey). Track 642 (TIMUR@1375) is this truck, leaves left edge ~f1450. Long body (cab + ~3x cab-length tarp body), rear axles hidden behind van; TB assumed (class could be KS if rear is single axle)."
+ },
+ {
+  "gid": "V1-25",
+  "cls": "SM",
+  "first_frame": 1286,
+  "last_frame": 1440,
+  "track_ids": [
+   554,
+   621
+  ],
+  "origin_zone": "BARAT",
+  "exit_zone": "TIMUR",
+  "bbox_first": [
+   1626,
+   612,
+   1774,
+   691
+  ],
+  "confidence": "high",
+  "evidence": "o2 f1280-1350; p1 f1385-1452",
+  "notes": "Single rider (blue helmet) on dark scooter, enters right edge ~f1286, crosses KOTAK leftwards, leaves left edge ~f1440 (TIMUR). 621 is the same scooter after ID switch."
+ },
+ {
+  "gid": "V1-26",
+  "cls": "TB",
+  "first_frame": 1296,
+  "last_frame": 1503,
+  "track_ids": [
+   568,
+   547
+  ],
+  "origin_zone": "TIMUR",
+  "exit_zone": "BARAT",
+  "bbox_first": [
+   323,
+   325,
+   415,
+   398
+  ],
+  "confidence": "high",
+  "evidence": "s5 f1250-1375; s7 f1280-1305; s4; s6 f1440-1525; tracks 568,547",
+  "notes": "Grey-white box (van) truck, cab on right, moving RIGHT. Emerges from behind semi #2 trailer at far left ~f1296 (cab x~320-415@f1301); track 547 from ~f1360 to f1480 is this truck ([512..911]@f1378 -> [1497..1914]@f1480). Tandem rear + front = 3 axles => TB. At f1495-1503 rear leaves right edge at y~650-700 (BARAT). Resolves conflict 2: V1B-08 (left, orange tarp) and V1B-10 (right, grey box) are 2 different trucks sharing id 547."
+ },
+ {
+  "gid": "V1-27",
+  "cls": "SM",
+  "first_frame": 1308,
+  "last_frame": 1430,
+  "track_ids": [
+   634
+  ],
+  "origin_zone": "BARAT",
+  "exit_zone": "TIMUR",
+  "bbox_first": [
+   1650,
+   610,
+   1790,
+   690
+  ],
+  "confidence": "high",
+  "evidence": "o2 f1310-1350; p1 f1385-1430",
+  "notes": "Red/dark scooter with 2 riders, enters right edge ~f1308 behind V1-blue-helmet scooter, same path, last box 634 f1405 at x~520; leaves left ~f1430."
+ },
+ {
+  "gid": "V1-28",
+  "cls": "SM",
+  "first_frame": 1355,
+  "last_frame": 1550,
+  "track_ids": [
+   640
+  ],
+  "origin_zone": "SELATAN",
+  "exit_zone": "STILL_IN_ZONE",
+  "bbox_first": [
+   1693,
+   510,
+   1781,
+   565
+  ],
+  "confidence": "low",
+  "evidence": "n1 f1335-1510; s3 f1530-1550",
+  "notes": "Motorbike enters from right edge on the far-right lane ~f1355, rides slowly left along the far lane past the island, ends waiting at x~1210-1340,y~430-450 (inside SELATAN wedge) from ~f1470 to end. Never left SELATAN (KOTAK blips are jitter at the diagonal). Real moving bike (moved ~400px), but stopped at the end."
+ },
+ {
+  "gid": "V1-29",
+  "cls": "SM",
+  "first_frame": 1365,
+  "last_frame": 1550,
+  "track_ids": [
+   659,
+   723
+  ],
+  "origin_zone": "SELATAN",
+  "exit_zone": "STILL_IN_ZONE",
+  "bbox_first": [
+   1757,
+   528,
+   1818,
+   583
+  ],
+  "confidence": "low",
+  "evidence": "n1 f1335-1510; s3 f1530-1550",
+  "notes": "Second motorbike following the previous one, same path and same stopped state at x~1210-1340 from ~f1470 to end (track 723 SELATAN f1515-1535)."
+ },
+ {
+  "gid": "V1-30",
+  "cls": "SM",
+  "first_frame": 1385,
+  "last_frame": 1550,
+  "track_ids": [
+   664,
+   705
+  ],
+  "origin_zone": "BARAT",
+  "exit_zone": "UTARA",
+  "bbox_first": [
+   1707,
+   751,
+   1781,
+   831
+  ],
+  "confidence": "high",
+  "evidence": "tracks 664/705; speed continuity 11-12 px/f",
+  "notes": "Yellow-vest rider moving left along near lane in front of fence; 664 (f1389-1415) and 705 (f1485-1537, UTARA) are the same bike (gap hidden behind grey box truck). One vehicle."
+ },
+ {
+  "gid": "V1-31",
+  "cls": "SM",
+  "first_frame": 1476,
+  "last_frame": 1550,
+  "track_ids": [
+   706
+  ],
+  "origin_zone": "BARAT",
+  "exit_zone": "KOTAK",
+  "bbox_first": [
+   1627,
+   626,
+   1776,
+   690
+  ],
+  "confidence": "high",
+  "evidence": "n1 f1490-1510; track 706",
+  "notes": "Motorbike with red/orange-shirt rider enters right edge ~f1476, crosses KOTAK leftwards (x~1630@f1490, ~1420@f1510), still in KOTAK at f1550."
+ },
+ {
+  "gid": "V1-32",
+  "cls": "TB",
+  "first_frame": 1478,
+  "last_frame": 1550,
+  "track_ids": [
+   708
+  ],
+  "origin_zone": "TIMUR",
+  "exit_zone": "KOTAK",
+  "bbox_first": [
+   0,
+   270,
+   284,
+   402
+  ],
+  "confidence": "high",
+  "evidence": "track 708 f1487-1550; s4 f1515-1545",
+  "notes": "Tanker truck (red cab, long tank, tandem) enters left edge ~f1478 moving right, bottom-centre reaches KOTAK (484,464) at f1550; partial at video end."
+ }
+]

@@ -1,0 +1,350 @@
+[
+ {
+  "gid": "V1A-01",
+  "cls": "TB",
+  "first_frame": 0,
+  "last_frame": 725,
+  "track_ids": [
+   1,
+   148,
+   187,
+   256
+  ],
+  "origin_zone": "TIMUR",
+  "exit_zone": "SELATAN",
+  "bbox_first": [
+   22,
+   266,
+   254,
+   391
+  ],
+  "partial": false,
+  "confidence": "high",
+  "notes": "Blue-cab truck with long white box body, front axle + rear tandem (3 axles). Creeps right along far road f0-725, leaves right behind orange truck 382."
+ },
+ {
+  "gid": "V1A-02",
+  "cls": "TB",
+  "first_frame": 0,
+  "last_frame": 665,
+  "track_ids": [
+   2,
+   194
+  ],
+  "origin_zone": "KOTAK_AT_START",
+  "exit_zone": "SELATAN",
+  "bbox_first": [
+   346,
+   350,
+   762,
+   592
+  ],
+  "partial": false,
+  "confidence": "high",
+  "notes": "Brown 3-axle dump truck (tandem rear), moving right at f0; hidden behind T4 f240-330, then continues right along far road, slow, out of sight ~f665. Exit inferred."
+ },
+ {
+  "gid": "V1A-03",
+  "cls": "TB",
+  "first_frame": 0,
+  "last_frame": 385,
+  "track_ids": [
+   12,
+   16,
+   49,
+   62,
+   72,
+   126,
+   187
+  ],
+  "origin_zone": "TIMUR",
+  "exit_zone": "UTARA",
+  "bbox_first": [
+   330,
+   300,
+   500,
+   400
+  ],
+  "partial": true,
+  "confidence": "low",
+  "notes": "Brown slatted dump truck queued behind T2 (hidden at f0), turns toward camera ~f90 (front view), then moves down-left and leaves left edge ~f385 toward UTARA. Axles not visible; long bed so TB assumed."
+ },
+ {
+  "gid": "V1A-04",
+  "cls": "TB",
+  "first_frame": 0,
+  "last_frame": ">800",
+  "track_ids": [
+   4,
+   66,
+   127,
+   205
+  ],
+  "origin_zone": "KOTAK_AT_START",
+  "exit_zone": "UTARA",
+  "bbox_first": [
+   1274,
+   346,
+   1504,
+   500
+  ],
+  "partial": false,
+  "confidence": "high",
+  "notes": "Green-cab slatted dump truck with tandem rear; creeps left along far road f0-360, crosses KOTAK, exits bottom-left to UTARA after f700; still visible at f800."
+ },
+ {
+  "gid": "V1A-05",
+  "cls": "TB",
+  "first_frame": 55,
+  "last_frame": 580,
+  "track_ids": [
+   43,
+   150,
+   151,
+   190,
+   233
+  ],
+  "origin_zone": "BARAT",
+  "exit_zone": "UTARA",
+  "bbox_first": [
+   1830,
+   470,
+   1920,
+   700
+  ],
+  "partial": true,
+  "confidence": "high",
+  "notes": "White-cab dump truck loaded with covered sand heap, tandem rear. Enters right edge ~f55 (unboxed f60-86), passes in front of barrier moving left (unboxed f126-278), exits bottom-left ~f580."
+ },
+ {
+  "gid": "V1A-06",
+  "cls": "MP",
+  "first_frame": 120,
+  "last_frame": ">800",
+  "track_ids": [
+   73,
+   393
+  ],
+  "origin_zone": "TIMUR",
+  "exit_zone": "STILL_IN_ZONE",
+  "bbox_first": [
+   0,
+   321,
+   12,
+   351
+  ],
+  "partial": true,
+  "confidence": "low",
+  "notes": "Dark grey MPV entering from left edge f120, crawls right along far road (~1px/f at 800 scale). Hidden behind dump truck 205 f590-660 (re-boxed as 393 from f663), goes behind orange truck 382 ~f730 heading to SELATAN/BARAT; fate after f728 unknown, flagged >800 to avoid double count."
+ },
+ {
+  "gid": "V1A-07",
+  "cls": "MP",
+  "first_frame": 105,
+  "last_frame": 470,
+  "track_ids": [
+   67,
+   198,
+   216
+  ],
+  "origin_zone": "TIMUR",
+  "exit_zone": "BARAT",
+  "bbox_first": [
+   571,
+   374,
+   607,
+   437
+  ],
+  "partial": false,
+  "confidence": "high",
+  "notes": "Silver MPV emerging from behind truck R, moving right along far road; hidden behind T4 f360-400, reappears as 216, exits right edge ~f470 into BARAT. Origin inferred (comes from queue on TIMUR far road)."
+ },
+ {
+  "gid": "V1A-08",
+  "cls": "MP",
+  "first_frame": 311,
+  "last_frame": ">800",
+  "track_ids": [
+   174,
+   270,
+   419,
+   433
+  ],
+  "origin_zone": "BARAT",
+  "exit_zone": "TIMUR",
+  "bbox_first": [
+   1755,
+   589,
+   1918,
+   691
+  ],
+  "partial": true,
+  "confidence": "high",
+  "notes": "Blue/teal minivan entering from right edge f311, driving left along the road; tracks 270,433 are ID fragments; reboxed as 419 f750+ and still visible near left at f800."
+ },
+ {
+  "gid": "V1A-09",
+  "cls": "TB",
+  "first_frame": 586,
+  "last_frame": ">800",
+  "track_ids": [
+   373,
+   377,
+   382,
+   424
+  ],
+  "origin_zone": "BARAT",
+  "exit_zone": "STILL_IN_ZONE",
+  "bbox_first": [
+   1830,
+   500,
+   1920,
+   690
+  ],
+  "partial": true,
+  "confidence": "high",
+  "notes": "Orange cab truck with blue tarpaulin load, front + tandem rear (3 axles). Enters right edge ~f586, drives left through KOTAK; still in view at f800."
+ },
+ {
+  "gid": "V1A-10",
+  "cls": "SM",
+  "first_frame": 40,
+  "last_frame": 148,
+  "track_ids": [],
+  "origin_zone": "KOTAK",
+  "exit_zone": "OUT_OF_VIEW",
+  "bbox_first": [
+   1050,
+   560,
+   1110,
+   620
+  ],
+  "partial": false,
+  "confidence": "low",
+  "notes": "Red-helmet rider on red scooter. First appears ~f40 behind black billboard, approaches camera slowly to the right, passes dark scooter M-B at f140, hidden behind sand truck cab from f149 and never reappears (probably went right/BARAT behind the truck). Never boxed by tracker."
+ },
+ {
+  "gid": "V1A-11",
+  "cls": "SM",
+  "first_frame": 56,
+  "last_frame": 330,
+  "track_ids": [
+   57,
+   108
+  ],
+  "origin_zone": "BARAT",
+  "exit_zone": "TIMUR",
+  "bbox_first": [
+   1840,
+   560,
+   1920,
+   720
+  ],
+  "partial": true,
+  "confidence": "low",
+  "notes": "Dark scooter, white-shirt rider; enters right edge ~f56 in front of sand truck cab, rides left across KOTAK (box 57 f98-115, 108 f194-240), goes behind truck R at ~f245; exit inferred as TIMUR/left edge while hidden."
+ },
+ {
+  "gid": "V1A-12",
+  "cls": "SM",
+  "first_frame": 188,
+  "last_frame": 497,
+  "track_ids": [
+   128,
+   132,
+   143,
+   159,
+   181,
+   244,
+   264
+  ],
+  "origin_zone": "TIMUR",
+  "exit_zone": "BARAT",
+  "bbox_first": [
+   550,
+   385,
+   600,
+   440
+  ],
+  "partial": true,
+  "confidence": "low",
+  "notes": "White-helmet rider on dark scooter; emerges from behind truck R at f188, creeps right along far road (orange-clad pedestrian walking next to it), hidden behind T4 f390-440, re-emerges as 244/264 and exits right into BARAT ~f497. Origin inferred."
+ },
+ {
+  "gid": "V1A-13",
+  "cls": "SM",
+  "first_frame": 430,
+  "last_frame": 504,
+  "track_ids": [],
+  "origin_zone": "BARAT",
+  "exit_zone": "OUT_OF_VIEW",
+  "bbox_first": [
+   1780,
+   650,
+   1900,
+   740
+  ],
+  "partial": true,
+  "confidence": "low",
+  "notes": "Cream scooter, blue-shirt rider, enters right edge ~f430 near wall, rides left along near lane, disappears behind black billboard at ~f504. Never boxed (id 245 is the parked moto)."
+ },
+ {
+  "gid": "V1A-14",
+  "cls": "SM",
+  "first_frame": 516,
+  "last_frame": 600,
+  "track_ids": [
+   294,
+   309,
+   313,
+   317
+  ],
+  "origin_zone": "BARAT",
+  "exit_zone": "OUT_OF_VIEW",
+  "bbox_first": [
+   1820,
+   640,
+   1920,
+   740
+  ],
+  "partial": true,
+  "confidence": "low",
+  "notes": "White/cream scooter with dark-clothed rider, enters right edge ~f516, rides left, passes behind billboard/car 174 at ~f596-600, not seen after."
+ },
+ {
+  "gid": "V1A-15",
+  "cls": "SM",
+  "first_frame": 504,
+  "last_frame": 596,
+  "track_ids": [],
+  "origin_zone": "SELATAN",
+  "exit_zone": "TIMUR",
+  "bbox_first": [
+   610,
+   385,
+   650,
+   420
+  ],
+  "partial": false,
+  "confidence": "low",
+  "notes": "Small dark moto on far road, hidden behind grey MPV 73 until it emerges at left of it f528, rides left (5px/f) and passes behind left signboard/pole at ~f596. Origin inferred (came from right along far road)."
+ },
+ {
+  "gid": "V1A-16",
+  "cls": "SM",
+  "first_frame": 602,
+  "last_frame": ">800",
+  "track_ids": [],
+  "origin_zone": "TIMUR",
+  "exit_zone": "STILL_IN_ZONE",
+  "bbox_first": [
+   160,
+   385,
+   215,
+   425
+  ],
+  "partial": true,
+  "confidence": "low",
+  "notes": "Dark moto rider emerging from behind left pole at ~f602 on far road, rides right (5-6px/f) past orange pedestrian, x~1280 at f790, still moving right at f800. Counted as separate from V1A-15 (opposite direction, 6-frame gap behind pole)."
+ }
+]

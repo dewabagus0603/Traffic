@@ -1,0 +1,16 @@
+6602
+C:\Users\Bagus\AppData\Local\hermes\cache\scratch\gd\Lib\site-packages\gdown\download.py:281: UserWarning: Replacing unreadable cookies file C:\Users\Bagus\.cache/gdown/cookies.txt: 'C:\\Users\\Bagus\\.cache/gdown/cookies.txt' does not look like a Netscape format cookies file
+  sess.cookies.update(_load_cookies(cookies_file=cookies_file))
+C:\Users\Bagus\AppData\Roaming\uv\python\cpython-3.11-windows-x86_64-none\Lib\http\cookiejar.py:2083: UserWarning: http.cookiejar bug!
+Traceback (most recent call last):
+  File "C:\Users\Bagus\AppData\Roaming\uv\python\cpython-3.11-windows-x86_64-none\Lib\http\cookiejar.py", line 2056, in _really_load
+    assert domain_specified == initial_dot
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError
+
+  _warn_unhandled_exception()
+C:\Users\Bagus\AppData\Local\hermes\cache\scratch\gd\Lib\site-packages\gdown\download.py:281: UserWarning: Replacing unreadable cookies file C:\Users\Bagus\.cache/gdown/cookies.txt: invalid Netscape format cookies file 'C:\\Users\\Bagus\\.cache/gdown/cookies.txt': 'oogleusercontent.com\tTRUE\t/docs/securesc/v7i4j2qe1k1qt0tfdmc869d843p9ti9q\tTRUE\t1796146064\tAUTH_cq6aed7tgoulhr8sonet2p0n6nq3f09v\t11874352040261400247Z|1796145750000|lnjtfm9ifbj34g5aaq59jejb3e7o1nrr'
+  sess.cookies.update(_load_cookies(cookies_file=cookies_file))
+C:\Users\Bagus\AppData\Local\hermes\cache\scratch\gd\Lib\site-packages\gdown\download.py:281: UserWarning: Replacing unreadable cookies file C:\Users\Bagus\.cache/gdown/cookies.txt: invalid Netscape format cookies file 'C:\\Users\\Bagus\\.cache/gdown/cookies.txt': 'oogleusercontent.com\tTRUE\t/docs/securesc/i20scihkcvqnf93kjlsmec8o8vi35ikg\tTRUE\t1796146124\tAUTH_cdav7dsi9p4gs0rl9sjl6vo7qniflc67\t05106309176618631086Z|1796145750000|8s7opm7m6f2dbhvm6bbnn37m8ar8mdok'
+  sess.cookies.update(_load_cookies(cookies_file=cookies_file))
+ok 6601 fail 1

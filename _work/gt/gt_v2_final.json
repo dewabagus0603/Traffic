@@ -1,0 +1,378 @@
+[
+ {
+  "gid": "V2-01",
+  "cls": "TB",
+  "first_frame": 0,
+  "last_frame": 85,
+  "track_ids": [
+   3
+  ],
+  "origin_zone": "UTARA",
+  "exit_zone": "STILL_IN_ZONE",
+  "bbox_first": [
+   2,
+   402,
+   461,
+   822
+  ],
+  "confidence": "low",
+  "evidence": "Rear of loaded dump truck at left edge f0-45; two close rear wheels (tandem) visible at f0; leaves frame left in UTARA.",
+  "notes": "Cab never seen; TB from tandem rear wheels."
+ },
+ {
+  "gid": "V2-02",
+  "cls": "TB",
+  "first_frame": 0,
+  "last_frame": 430,
+  "track_ids": [
+   2
+  ],
+  "origin_zone": "KOTAK_AT_START",
+  "exit_zone": "SELATAN",
+  "bbox_first": [
+   287,
+   291,
+   773,
+   540
+  ],
+  "confidence": "high",
+  "evidence": "Loaded dump truck, tandem rear axles visible, crosses L->R, heads to yard gate top-right; hidden behind orange truck ~f430.",
+  "notes": ""
+ },
+ {
+  "gid": "V2-03",
+  "cls": "MP",
+  "first_frame": 0,
+  "last_frame": 540,
+  "track_ids": [
+   1,
+   80,
+   81,
+   103,
+   104,
+   105,
+   118
+  ],
+  "origin_zone": "KOTAK_AT_START",
+  "exit_zone": "TIMUR",
+  "bbox_first": [
+   1216,
+   507,
+   1520,
+   680
+  ],
+  "confidence": "high",
+  "evidence": "Dark pickup (trk1 + split IDs) drives right-centre -> left across KOTAK, decelerates and parks at x~161-329 (TIMUR) ~f540.",
+  "notes": "User decision: counted as MP for moving part f0-~540; parked afterwards."
+ },
+ {
+  "gid": "V2-04",
+  "cls": "MP",
+  "first_frame": 16,
+  "last_frame": 126,
+  "track_ids": [
+   7,
+   14,
+   24,
+   29
+  ],
+  "origin_zone": "TIMUR",
+  "exit_zone": "STILL_IN_ZONE",
+  "bbox_first": [
+   465,
+   262,
+   560,
+   302
+  ],
+  "confidence": "high",
+  "evidence": "White Carry-type pickup emerges from behind dump truck f16 on far road, moves left, exits left edge; never leaves TIMUR.",
+  "notes": ""
+ },
+ {
+  "gid": "V2-05",
+  "cls": "SM",
+  "first_frame": 46,
+  "last_frame": 92,
+  "track_ids": [],
+  "origin_zone": "TIMUR",
+  "exit_zone": "STILL_IN_ZONE",
+  "bbox_first": [
+   280,
+   255,
+   335,
+   322
+  ],
+  "confidence": "high",
+  "evidence": "Motorbike (red jacket) overtaking behind white pickup from f46, exits left; never boxed; stays in TIMUR.",
+  "notes": ""
+ },
+ {
+  "gid": "V2-06",
+  "cls": "KS",
+  "first_frame": 85,
+  "last_frame": 610,
+  "track_ids": [
+   42,
+   56,
+   58
+  ],
+  "origin_zone": "BARAT",
+  "exit_zone": "TIMUR",
+  "bbox_first": [
+   1860,
+   640,
+   1920,
+   780
+  ],
+  "confidence": "high",
+  "evidence": "Blue-cab 2-axle dump truck with sand load, from right edge across KOTAK to left.",
+  "notes": ""
+ },
+ {
+  "gid": "V2-07",
+  "cls": "MP",
+  "first_frame": 98,
+  "last_frame": 612,
+  "track_ids": [
+   52,
+   54,
+   67,
+   72,
+   85
+  ],
+  "origin_zone": "BARAT",
+  "exit_zone": "TIMUR",
+  "bbox_first": [
+   1840,
+   790,
+   1920,
+   890
+  ],
+  "confidence": "high",
+  "evidence": "White hatchback follows blue dump truck from right edge to left exit.",
+  "notes": ""
+ },
+ {
+  "gid": "V2-08",
+  "cls": "MP",
+  "first_frame": 254,
+  "last_frame": 358,
+  "track_ids": [
+   78
+  ],
+  "origin_zone": "SELATAN",
+  "exit_zone": "STILL_IN_ZONE",
+  "bbox_first": [
+   1760,
+   413,
+   1804,
+   465
+  ],
+  "confidence": "low",
+  "evidence": "Dark SUV moves from yard gate area down-left (f254-350); hidden behind orange truck from ~f358; never reappears on the road f380-520 (probably turned back into yard behind gate poles).",
+  "notes": "Fate unknown; first_frame = tracker start."
+ },
+ {
+  "gid": "V2-09",
+  "cls": "TB",
+  "first_frame": 308,
+  "last_frame": 675,
+  "track_ids": [
+   88,
+   90,
+   160
+  ],
+  "origin_zone": "BARAT",
+  "exit_zone": "TIMUR",
+  "bbox_first": [
+   1810,
+   540,
+   1920,
+   740
+  ],
+  "confidence": "high",
+  "evidence": "Orange-cab tarped long truck, 3 axles (tandem rear visible f395-430), from right edge across KOTAK to left exit.",
+  "notes": ""
+ },
+ {
+  "gid": "V2-10",
+  "cls": "SM",
+  "first_frame": 808,
+  "last_frame": 882,
+  "track_ids": [],
+  "origin_zone": "BARAT",
+  "exit_zone": "TIMUR",
+  "bbox_first": [
+   1535,
+   690,
+   1695,
+   775
+  ],
+  "confidence": "high",
+  "evidence": "Motorbike with 2 riders enters bottom-right, crosses KOTAK, passes far-left TIMUR by ~f880; never boxed.",
+  "notes": "Last frame corrected from 918 (not visible at f885)."
+ },
+ {
+  "gid": "V2-11",
+  "cls": "SM",
+  "first_frame": 866,
+  "last_frame": 1266,
+  "track_ids": [
+   287
+  ],
+  "origin_zone": "SELATAN",
+  "exit_zone": "BARAT",
+  "bbox_first": [
+   1155,
+   320,
+   1195,
+   370
+  ],
+  "confidence": "high",
+  "evidence": "Rider (red/grey jacket) appears from yard gate by concrete barrier f866, creeps along road edge at ~(1120-1180,365-395) f866-1060, hidden by yellow trailer f1060-1112, resumes f1114 and rides right to BARAT (trk 287 f1155-1266).",
+  "notes": "Verified same rider throughout (same jacket); moving on road edge, origin SELATAN, exit BARAT. Not V2B-03 white scooter."
+ },
+ {
+  "gid": "V2-12",
+  "cls": "SM",
+  "first_frame": 1016,
+  "last_frame": 1105,
+  "track_ids": [
+   211
+  ],
+  "origin_zone": "UTARA",
+  "exit_zone": "BARAT",
+  "bbox_first": [
+   0,
+   680,
+   60,
+   780
+  ],
+  "confidence": "high",
+  "evidence": "Dark scooter enters bottom-left from UTARA, crosses KOTAK along fence to the right.",
+  "notes": ""
+ },
+ {
+  "gid": "V2-13",
+  "cls": "SM",
+  "first_frame": 1017,
+  "last_frame": 1142,
+  "track_ids": [
+   270
+  ],
+  "origin_zone": "TIMUR",
+  "exit_zone": "BARAT",
+  "bbox_first": [
+   5,
+   110,
+   45,
+   170
+  ],
+  "confidence": "low",
+  "evidence": "Scooter enters far-left top road f1017, rides right ~10 px/f, hidden behind yellow trailer f1090-1114, emerges as white scooter (trk 270 f1116-1125), exits toward BARAT behind gate poles ~f1140.",
+  "notes": "Identity link far-left bike = white scooter inferred from timing/speed. Previously mislabelled as trk 287."
+ },
+ {
+  "gid": "V2-14",
+  "cls": "TB",
+  "first_frame": 1028,
+  "last_frame": 1229,
+  "track_ids": [
+   238,
+   251,
+   262
+  ],
+  "origin_zone": "BARAT",
+  "exit_zone": "TIMUR",
+  "bbox_first": [
+   1650,
+   520,
+   1920,
+   740
+  ],
+  "confidence": "high",
+  "evidence": "Yellow tractor + long box semi-trailer (tandem rear), BARAT->KOTAK->TIMUR exit left.",
+  "notes": ""
+ },
+ {
+  "gid": "V2-15",
+  "cls": "KS",
+  "first_frame": 1110,
+  "last_frame": 1270,
+  "track_ids": [
+   278
+  ],
+  "origin_zone": "BARAT",
+  "exit_zone": "TIMUR",
+  "bbox_first": [
+   1700,
+   600,
+   1920,
+   760
+  ],
+  "confidence": "low",
+  "evidence": "Red-cab white box truck, 2 axles with dual rear tyres, box ~1.5-2x cab length, clearly larger than the pickup.",
+  "notes": "KS (Colt-diesel type box); could be MP if judged light truck."
+ },
+ {
+  "gid": "V2-16",
+  "cls": "SM",
+  "first_frame": 1221,
+  "last_frame": 1315,
+  "track_ids": [
+   306
+  ],
+  "origin_zone": "BARAT",
+  "exit_zone": "TIMUR",
+  "bbox_first": [
+   1530,
+   670,
+   1680,
+   770
+  ],
+  "confidence": "high",
+  "evidence": "Motorbike (green jacket) from BARAT across KOTAK, then along far road in TIMUR, last seen ~f1312-1315 at left edge.",
+  "notes": "Exit TIMUR (not OUT_OF_VIEW): at f1276-1312 it is on far road inside TIMUR."
+ },
+ {
+  "gid": "V2-17",
+  "cls": "TB",
+  "first_frame": 1296,
+  "last_frame": 1480,
+  "track_ids": [
+   357
+  ],
+  "origin_zone": "BARAT",
+  "exit_zone": "TIMUR",
+  "bbox_first": [
+   1840,
+   470,
+   1920,
+   740
+  ],
+  "confidence": "low",
+  "evidence": "Blue/green tarped truck enters right edge in BARAT f~1296, crosses KOTAK, exits top-left in TIMUR ~f1480. Front axle + wheels at 2 further positions (tandem) visible f1350/1395.",
+  "notes": "Origin BARAT confirmed (auto only tracked from f1417). Axle count blurry, TB low confidence."
+ },
+ {
+  "gid": "V2-18",
+  "cls": "TB",
+  "first_frame": 1381,
+  "last_frame": 1558,
+  "track_ids": [
+   338,
+   366
+  ],
+  "origin_zone": "TIMUR",
+  "exit_zone": "KOTAK",
+  "bbox_first": [
+   0,
+   65,
+   30,
+   156
+  ],
+  "confidence": "low",
+  "evidence": "Hino-type cab-over with tan/green tarp body enters from far left f~1381, drives slowly right; two close rear wheels (tandem) visible f1480-1555; ground point enters KOTAK boundary at end (bottom-centre ~(713,346)).",
+  "notes": "Border case TIMUR/KOTAK at end; axles blurry."
+ }
+]
