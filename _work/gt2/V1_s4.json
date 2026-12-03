@@ -1,0 +1,1255 @@
+[
+ {
+  "key": "V1-s4-01",
+  "cls": "TB",
+  "first_frame": 1150,
+  "last_frame": 1310,
+  "segments": [
+   {
+    "cid": "C075",
+    "f_from": 1150,
+    "f_to": 1175
+   },
+   {
+    "cid": "C174",
+    "f_from": 1185,
+    "f_to": 1195
+   },
+   {
+    "cid": "C195",
+    "f_from": 1200,
+    "f_to": 1200
+   },
+   {
+    "cid": "C075",
+    "f_from": 1205,
+    "f_to": 1235
+   },
+   {
+    "cid": "C075",
+    "f_from": 1250,
+    "f_to": 1250
+   },
+   {
+    "cid": "C075",
+    "f_from": 1260,
+    "f_to": 1305
+   }
+  ],
+  "manual_kf": [
+   [
+    1180,
+    509,
+    350,
+    1275,
+    590
+   ],
+   [
+    1240,
+    207,
+    315,
+    740,
+    500
+   ],
+   [
+    1245,
+    190,
+    312,
+    715,
+    496
+   ],
+   [
+    1255,
+    86,
+    288,
+    648,
+    499
+   ],
+   [
+    1310,
+    0,
+    277,
+    330,
+    440
+   ]
+  ],
+  "occluded": [],
+  "origin_zone": "BARAT",
+  "exit_zone": "TIMUR",
+  "confidence": "high",
+  "evidence": "Traced back to f1035-1065: cab enters at right edge gate pillars (BARAT) at f~1055-1065; f1150-1310 moves left through KOTAK top lane into TIMUR; trailer rear leaves left edge ~f1305-1310 (strip x0-700 f1240-1335).",
+  "notes": "Blue-cab 5+ axle flatbed carrying a tank/armoured load (tronton/trailer). Cids C075/C174 only partly on it."
+ },
+ {
+  "key": "V1-s4-02",
+  "cls": "MP",
+  "first_frame": 1190,
+  "last_frame": 1490,
+  "segments": [
+   {
+    "cid": "C193",
+    "f_from": 1200,
+    "f_to": 1200
+   },
+   {
+    "cid": "C176",
+    "f_from": 1210,
+    "f_to": 1255
+   },
+   {
+    "cid": "C198",
+    "f_from": 1265,
+    "f_to": 1265
+   },
+   {
+    "cid": "C193",
+    "f_from": 1270,
+    "f_to": 1290
+   },
+   {
+    "cid": "C176",
+    "f_from": 1295,
+    "f_to": 1485
+   }
+  ],
+  "manual_kf": [
+   [
+    1190,
+    1830,
+    620,
+    1920,
+    735
+   ],
+   [
+    1195,
+    1760,
+    610,
+    1920,
+    735
+   ],
+   [
+    1205,
+    1600,
+    600,
+    1860,
+    750
+   ],
+   [
+    1260,
+    1042,
+    522,
+    1322,
+    625
+   ],
+   [
+    1490,
+    100,
+    352,
+    220,
+    427
+   ]
+  ],
+  "occluded": [],
+  "origin_zone": "BARAT",
+  "exit_zone": "TIMUR",
+  "confidence": "high",
+  "evidence": "Appears at right edge behind gate pillars f1190-1200 (strip x960-1920,y600-1080 f1150-1200); moves left f1210-1480 (cid C176); last seen f1490 at x~100-220 going behind left sign/pillar inside TIMUR.",
+  "notes": "White minibus/van, lower body hidden by fence boards f1205-1310 (box includes hidden part)."
+ },
+ {
+  "key": "V1-s4-03",
+  "cls": "TB",
+  "first_frame": 1210,
+  "last_frame": 1425,
+  "segments": [
+   {
+    "cid": "C192",
+    "f_from": 1220,
+    "f_to": 1250
+   },
+   {
+    "cid": "C196",
+    "f_from": 1255,
+    "f_to": 1255
+   },
+   {
+    "cid": "C192",
+    "f_from": 1260,
+    "f_to": 1260
+   },
+   {
+    "cid": "C129",
+    "f_from": 1265,
+    "f_to": 1270
+   },
+   {
+    "cid": "C176",
+    "f_from": 1275,
+    "f_to": 1290
+   },
+   {
+    "cid": "C129",
+    "f_from": 1295,
+    "f_to": 1315
+   },
+   {
+    "cid": "C193",
+    "f_from": 1320,
+    "f_to": 1335
+   },
+   {
+    "cid": "C075",
+    "f_from": 1340,
+    "f_to": 1360
+   },
+   {
+    "cid": "C227",
+    "f_from": 1365,
+    "f_to": 1390
+   },
+   {
+    "cid": "C201",
+    "f_from": 1395,
+    "f_to": 1415
+   }
+  ],
+  "manual_kf": [
+   [
+    1210,
+    1850,
+    440,
+    1920,
+    650
+   ],
+   [
+    1215,
+    1730,
+    440,
+    1920,
+    650
+   ],
+   [
+    1420,
+    0,
+    300,
+    215,
+    445
+   ],
+   [
+    1425,
+    0,
+    300,
+    130,
+    440
+   ]
+  ],
+  "occluded": [],
+  "origin_zone": "BARAT",
+  "exit_zone": "TIMUR",
+  "confidence": "high",
+  "evidence": "Enters right edge f1210-1215 (BARAT gate, strips B f1205-1255); crosses KOTAK/top lane leftwards f1260-1385 (rear wheels tandem seen f1262); leaves left edge ~f1425 (strip x0-700 f1340-1385, A f1370-1425).",
+  "notes": "Orange tarp-covered long truck, tandem rear axle (3 axles) -> TB. Cids C192/C193/C129/C196 are fragments/clipped at tile edges."
+ },
+ {
+  "key": "V1-s4-04",
+  "cls": "SM",
+  "first_frame": 1150,
+  "last_frame": 1270,
+  "segments": [
+   {
+    "cid": "C194",
+    "f_from": 1210,
+    "f_to": 1210
+   },
+   {
+    "cid": "C197",
+    "f_from": 1215,
+    "f_to": 1215
+   },
+   {
+    "cid": "C199",
+    "f_from": 1220,
+    "f_to": 1220
+   },
+   {
+    "cid": "C198",
+    "f_from": 1225,
+    "f_to": 1225
+   },
+   {
+    "cid": "C196",
+    "f_from": 1230,
+    "f_to": 1230
+   }
+  ],
+  "manual_kf": [
+   [
+    1150,
+    415,
+    345,
+    465,
+    405
+   ],
+   [
+    1155,
+    455,
+    345,
+    505,
+    405
+   ],
+   [
+    1160,
+    495,
+    347,
+    545,
+    407
+   ],
+   [
+    1165,
+    535,
+    350,
+    585,
+    410
+   ],
+   [
+    1170,
+    580,
+    352,
+    630,
+    412
+   ],
+   [
+    1205,
+    975,
+    455,
+    1030,
+    500
+   ],
+   [
+    1235,
+    1372,
+    455,
+    1441,
+    508
+   ]
+  ],
+  "occluded": [
+   [
+    1175,
+    1200
+   ],
+   [
+    1240,
+    1270
+   ]
+  ],
+  "origin_zone": "TIMUR",
+  "exit_zone": "BARAT",
+  "confidence": "low",
+  "evidence": "f1150-1170 small 2-rider bike at TIMUR far lane heading right (strip x300-1100 f1150-1210); hidden behind T1 cab/trailer f1175-1205; reappears x~1000 at f1210 (m1 crop), rides right until f1235 then hidden behind orange truck T2; not visible at right edge f1250-1280 (crop x1600-1920).",
+  "notes": "Origin back-trace before f1150 not fully resolved (glare near left sign); exit BARAT inferred from direction/speed (~13px/frame) toward right gate. Two riders."
+ },
+ {
+  "key": "V1-s4-05",
+  "cls": "SM",
+  "first_frame": 1285,
+  "last_frame": 1490,
+  "segments": [
+   {
+    "cid": "C212",
+    "f_from": 1290,
+    "f_to": 1290
+   },
+   {
+    "cid": "C211",
+    "f_from": 1295,
+    "f_to": 1295
+   },
+   {
+    "cid": "C198",
+    "f_from": 1300,
+    "f_to": 1300
+   },
+   {
+    "cid": "C192",
+    "f_from": 1315,
+    "f_to": 1315
+   },
+   {
+    "cid": "C225",
+    "f_from": 1320,
+    "f_to": 1320
+   },
+   {
+    "cid": "C222",
+    "f_from": 1330,
+    "f_to": 1330
+   },
+   {
+    "cid": "C215",
+    "f_from": 1335,
+    "f_to": 1345
+   },
+   {
+    "cid": "C196",
+    "f_from": 1350,
+    "f_to": 1350
+   },
+   {
+    "cid": "C226",
+    "f_from": 1355,
+    "f_to": 1355
+   },
+   {
+    "cid": "C196",
+    "f_from": 1360,
+    "f_to": 1360
+   },
+   {
+    "cid": "C218",
+    "f_from": 1365,
+    "f_to": 1365
+   },
+   {
+    "cid": "C129",
+    "f_from": 1370,
+    "f_to": 1370
+   }
+  ],
+  "manual_kf": [
+   [
+    1285,
+    1733,
+    588,
+    1845,
+    694
+   ],
+   [
+    1305,
+    1382,
+    548,
+    1470,
+    625
+   ],
+   [
+    1310,
+    1294,
+    528,
+    1380,
+    600
+   ],
+   [
+    1325,
+    1072,
+    525,
+    1165,
+    590
+   ],
+   [
+    1375,
+    609,
+    435,
+    654,
+    516
+   ],
+   [
+    1380,
+    582,
+    425,
+    609,
+    498
+   ],
+   [
+    1385,
+    556,
+    425,
+    585,
+    497
+   ]
+  ],
+  "occluded": [
+   [
+    1390,
+    1490
+   ]
+  ],
+  "origin_zone": "BARAT",
+  "exit_zone": "TIMUR",
+  "confidence": "low",
+  "evidence": "Enters from right gate behind pillars f1285 (strip x1000-1920,y470-720 f1280-1345); crosses KOTAK leftwards (C198/C212/C211 pieces, C215 f1335-1345); f1380-1385 reaches rear of white van W and is hidden behind it; never emerges in front of W (A f1425-1485).",
+  "notes": "Blue helmet dark scooter. Exit TIMUR inferred (hidden behind W until W reaches left edge ~f1490)."
+ },
+ {
+  "key": "V1-s4-06",
+  "cls": "SM",
+  "first_frame": 1310,
+  "last_frame": 1490,
+  "segments": [
+   {
+    "cid": "C198",
+    "f_from": 1315,
+    "f_to": 1315
+   },
+   {
+    "cid": "C192",
+    "f_from": 1335,
+    "f_to": 1335
+   },
+   {
+    "cid": "C222",
+    "f_from": 1350,
+    "f_to": 1350
+   },
+   {
+    "cid": "C215",
+    "f_from": 1355,
+    "f_to": 1370
+   },
+   {
+    "cid": "C205",
+    "f_from": 1375,
+    "f_to": 1375
+   },
+   {
+    "cid": "C196",
+    "f_from": 1380,
+    "f_to": 1380
+   },
+   {
+    "cid": "C129",
+    "f_from": 1385,
+    "f_to": 1385
+   },
+   {
+    "cid": "C075",
+    "f_from": 1390,
+    "f_to": 1420
+   }
+  ],
+  "manual_kf": [
+   [
+    1310,
+    1664,
+    622,
+    1811,
+    698
+   ],
+   [
+    1320,
+    1474,
+    578,
+    1565,
+    672
+   ],
+   [
+    1325,
+    1370,
+    545,
+    1445,
+    600
+   ],
+   [
+    1330,
+    1262,
+    540,
+    1345,
+    600
+   ],
+   [
+    1340,
+    1085,
+    522,
+    1180,
+    590
+   ],
+   [
+    1345,
+    1015,
+    520,
+    1105,
+    590
+   ]
+  ],
+  "occluded": [
+   [
+    1425,
+    1490
+   ]
+  ],
+  "origin_zone": "BARAT",
+  "exit_zone": "TIMUR",
+  "confidence": "low",
+  "evidence": "Enters right gate f1310 (red bike, two riders, strip x1000-1920 f1280-1345); crosses KOTAK left (C215 f1355-1370, C192/C225/C222 pieces); f1420 at x~430-465 meets rear of van W and is hidden behind it f1425+ (r2 strip f1345-1425, A f1425-1485).",
+  "notes": "Exit TIMUR inferred as for V1-s4-05."
+ },
+ {
+  "key": "V1-s4-07",
+  "cls": "SM",
+  "first_frame": 1350,
+  "last_frame": 1485,
+  "segments": [
+   {
+    "cid": "C229",
+    "f_from": 1360,
+    "f_to": 1380
+   },
+   {
+    "cid": "C231",
+    "f_from": 1390,
+    "f_to": 1390
+   },
+   {
+    "cid": "C229",
+    "f_from": 1395,
+    "f_to": 1410
+   },
+   {
+    "cid": "C238",
+    "f_from": 1415,
+    "f_to": 1415
+   },
+   {
+    "cid": "C229",
+    "f_from": 1420,
+    "f_to": 1420
+   },
+   {
+    "cid": "C249",
+    "f_from": 1470,
+    "f_to": 1480
+   },
+   {
+    "cid": "C236",
+    "f_from": 1485,
+    "f_to": 1485
+   }
+  ],
+  "manual_kf": [
+   [
+    1350,
+    1800,
+    490,
+    1860,
+    562
+   ],
+   [
+    1355,
+    1749,
+    488,
+    1815,
+    562
+   ],
+   [
+    1385,
+    1555,
+    480,
+    1625,
+    538
+   ],
+   [
+    1465,
+    1255,
+    425,
+    1281,
+    455
+   ]
+  ],
+  "occluded": [
+   [
+    1425,
+    1460
+   ]
+  ],
+  "origin_zone": "BARAT",
+  "exit_zone": "SELATAN",
+  "confidence": "low",
+  "evidence": "Enters right gate f1340-1350 (B f1315-1365, strip x1330-1920 f1335-1380), crosses KOTAK top lane left slowly (C229 f1360-1420); hidden behind white box truck T3 f1425-1460; small rider re-emerges f1465-1485 at x~1230-1280 on far lane (C249/C236), stops there.",
+  "notes": "Identity of the re-emerging far-lane figure is uncertain (could be pedestrian); no moving bike seen elsewhere afterwards. White helmet."
+ },
+ {
+  "key": "V1-s4-08",
+  "cls": "SM",
+  "first_frame": 1375,
+  "last_frame": 1430,
+  "segments": [
+   {
+    "cid": "C232",
+    "f_from": 1375,
+    "f_to": 1385
+   },
+   {
+    "cid": "C198",
+    "f_from": 1390,
+    "f_to": 1430
+   }
+  ],
+  "manual_kf": [],
+  "occluded": [],
+  "origin_zone": "BARAT",
+  "exit_zone": "KOTAK",
+  "confidence": "low",
+  "evidence": "Enters right gate f1375 behind M3 (strip x1330-1920 f1335-1430); follows M3 leftwards (C232, C198 f1390-1430); from f1435 hidden by white box truck T3; not seen again after T3 passes (x1100-1350 f1455-1515 clear).",
+  "notes": "Last seen in KOTAK; fate after occlusion unresolved."
+ },
+ {
+  "key": "V1-s4-09",
+  "cls": "SM",
+  "first_frame": 1385,
+  "last_frame": 1550,
+  "segments": [
+   {
+    "cid": "C235",
+    "f_from": 1400,
+    "f_to": 1415
+   },
+   {
+    "cid": "C235",
+    "f_from": 1430,
+    "f_to": 1430
+   },
+   {
+    "cid": "C240",
+    "f_from": 1440,
+    "f_to": 1440
+   },
+   {
+    "cid": "C240",
+    "f_from": 1450,
+    "f_to": 1450
+   },
+   {
+    "cid": "C231",
+    "f_from": 1465,
+    "f_to": 1465
+   },
+   {
+    "cid": "C231",
+    "f_from": 1485,
+    "f_to": 1535
+   }
+  ],
+  "manual_kf": [
+   [
+    1385,
+    1800,
+    740,
+    1920,
+    832
+   ],
+   [
+    1390,
+    1689,
+    735,
+    1846,
+    831
+   ],
+   [
+    1395,
+    1629,
+    700,
+    1786,
+    826
+   ],
+   [
+    1420,
+    1360,
+    690,
+    1470,
+    825
+   ],
+   [
+    1425,
+    1246,
+    720,
+    1390,
+    815
+   ],
+   [
+    1435,
+    1132,
+    725,
+    1260,
+    830
+   ],
+   [
+    1445,
+    1003,
+    740,
+    1146,
+    840
+   ],
+   [
+    1455,
+    890,
+    735,
+    1030,
+    835
+   ],
+   [
+    1460,
+    870,
+    715,
+    985,
+    831
+   ],
+   [
+    1470,
+    739,
+    775,
+    880,
+    860
+   ],
+   [
+    1475,
+    687,
+    785,
+    820,
+    870
+   ],
+   [
+    1480,
+    634,
+    795,
+    760,
+    880
+   ],
+   [
+    1540,
+    233,
+    920,
+    340,
+    1040
+   ],
+   [
+    1545,
+    205,
+    940,
+    300,
+    1050
+   ],
+   [
+    1550,
+    195,
+    965,
+    285,
+    1060
+   ]
+  ],
+  "occluded": [],
+  "origin_zone": "BARAT",
+  "exit_zone": "UTARA",
+  "confidence": "high",
+  "evidence": "Appears at right edge gate f1385-1390 on the road behind the pink fence (D strips f1370-1425); runs left along y~700-840 (C235 f1390-1440, C240 f1450), emerges at fence left end (C231 f1465), continues down-left into UTARA (C231 f1485-1535); still moving behind bushes at f1540-1550 (crop x0-500,y900-1080).",
+  "notes": "Yellow-shirt rider, dark bike. Ends inside UTARA at video end."
+ },
+ {
+  "key": "V1-s4-10",
+  "cls": "SM",
+  "first_frame": 1475,
+  "last_frame": 1550,
+  "segments": [
+   {
+    "cid": "C180",
+    "f_from": 1480,
+    "f_to": 1505
+   },
+   {
+    "cid": "C259",
+    "f_from": 1535,
+    "f_to": 1540
+   },
+   {
+    "cid": "C259",
+    "f_from": 1550,
+    "f_to": 1550
+   }
+  ],
+  "manual_kf": [
+   [
+    1475,
+    1780,
+    600,
+    1850,
+    680
+   ],
+   [
+    1510,
+    1385,
+    550,
+    1445,
+    625
+   ],
+   [
+    1515,
+    1330,
+    545,
+    1395,
+    625
+   ],
+   [
+    1520,
+    1265,
+    536,
+    1335,
+    615
+   ],
+   [
+    1525,
+    1215,
+    532,
+    1280,
+    615
+   ],
+   [
+    1530,
+    1165,
+    527,
+    1230,
+    605
+   ],
+   [
+    1545,
+    1027,
+    525,
+    1123,
+    585
+   ]
+  ],
+  "occluded": [],
+  "origin_zone": "BARAT",
+  "exit_zone": "KOTAK",
+  "confidence": "high",
+  "evidence": "Hidden behind T3/gate pillars until f1475, emerges at x~1780-1850,y600-690 (BARAT) (strip x1500-1920 f1440-1510); rides left along KOTAK top lane (strip x950-1650,y500-700 f1495-1550); at f1550 still in KOTAK centre (983-1081, 530-576).",
+  "notes": "Orange shirt, black bike; lower body partly behind fence boards f1505-1530."
+ },
+ {
+  "key": "V1-s4-11",
+  "cls": "SM",
+  "first_frame": 1400,
+  "last_frame": 1550,
+  "segments": [
+   {
+    "cid": "C237",
+    "f_from": 1410,
+    "f_to": 1445
+   },
+   {
+    "cid": "C253",
+    "f_from": 1500,
+    "f_to": 1505
+   },
+   {
+    "cid": "C253",
+    "f_from": 1515,
+    "f_to": 1515
+   },
+   {
+    "cid": "C253",
+    "f_from": 1525,
+    "f_to": 1550
+   }
+  ],
+  "manual_kf": [
+   [
+    1400,
+    1822,
+    392,
+    1848,
+    430
+   ],
+   [
+    1405,
+    1822,
+    392,
+    1848,
+    430
+   ],
+   [
+    1450,
+    1773,
+    403,
+    1810,
+    445
+   ],
+   [
+    1455,
+    1772,
+    420,
+    1805,
+    448
+   ],
+   [
+    1510,
+    1778,
+    445,
+    1814,
+    490
+   ],
+   [
+    1520,
+    1779,
+    440,
+    1813,
+    485
+   ]
+  ],
+  "occluded": [
+   [
+    1460,
+    1495
+   ]
+  ],
+  "origin_zone": "SELATAN",
+  "exit_zone": "STILL_IN_ZONE",
+  "confidence": "low",
+  "evidence": "Appears behind gate poles at x~1830,y~395-430 f1400-1405 (strip x1730-1920,y370-520 f1400-1475), rides slowly left to x~1780 f1455, hidden by T3 f1460-1495, stopped at x~1780-1815 f1500-1550 (C253).",
+  "notes": "Far-lane motorbike (SELATAN) that stops. Ground contact y~445-490 inside SELATAN polygon."
+ },
+ {
+  "key": "V1-s4-12",
+  "cls": "SM",
+  "first_frame": 1400,
+  "last_frame": 1550,
+  "segments": [
+   {
+    "cid": "C255",
+    "f_from": 1505,
+    "f_to": 1505
+   },
+   {
+    "cid": "C255",
+    "f_from": 1515,
+    "f_to": 1520
+   },
+   {
+    "cid": "C253",
+    "f_from": 1525,
+    "f_to": 1525
+   },
+   {
+    "cid": "C255",
+    "f_from": 1530,
+    "f_to": 1550
+   }
+  ],
+  "manual_kf": [
+   [
+    1400,
+    1850,
+    392,
+    1882,
+    438
+   ],
+   [
+    1405,
+    1841,
+    392,
+    1873,
+    438
+   ],
+   [
+    1410,
+    1839,
+    392,
+    1871,
+    438
+   ],
+   [
+    1415,
+    1837,
+    392,
+    1869,
+    438
+   ],
+   [
+    1420,
+    1834,
+    392,
+    1866,
+    438
+   ],
+   [
+    1425,
+    1830,
+    392,
+    1862,
+    438
+   ],
+   [
+    1430,
+    1826,
+    392,
+    1858,
+    438
+   ],
+   [
+    1435,
+    1819,
+    392,
+    1851,
+    438
+   ],
+   [
+    1440,
+    1816,
+    392,
+    1848,
+    438
+   ],
+   [
+    1445,
+    1813,
+    392,
+    1845,
+    438
+   ],
+   [
+    1450,
+    1811,
+    392,
+    1843,
+    438
+   ],
+   [
+    1455,
+    1806,
+    392,
+    1838,
+    438
+   ],
+   [
+    1500,
+    1790,
+    430,
+    1825,
+    490
+   ],
+   [
+    1510,
+    1783,
+    410,
+    1822,
+    488
+   ]
+  ],
+  "occluded": [
+   [
+    1460,
+    1495
+   ]
+  ],
+  "origin_zone": "SELATAN",
+  "exit_zone": "STILL_IN_ZONE",
+  "confidence": "low",
+  "evidence": "White-helmet rider at far lane x~1860 f1400 creeping left to x~1822 f1455 (strip x1730-1920 f1400-1475); hidden by T3 f1460-1495; stopped at x~1780-1825,y405-490 f1500-1550 (C255).",
+  "notes": "Second stopped far-lane motorbike next to V1-s4-11. Early positions approximate."
+ },
+ {
+  "key": "V1-s4-13",
+  "cls": "TB",
+  "first_frame": 1300,
+  "last_frame": 1500,
+  "segments": [
+   {
+    "cid": "C216",
+    "f_from": 1305,
+    "f_to": 1305
+   },
+   {
+    "cid": "C075",
+    "f_from": 1310,
+    "f_to": 1335
+   },
+   {
+    "cid": "C075",
+    "f_from": 1345,
+    "f_to": 1375
+   },
+   {
+    "cid": "C193",
+    "f_from": 1380,
+    "f_to": 1380
+   },
+   {
+    "cid": "C075",
+    "f_from": 1385,
+    "f_to": 1385
+   },
+   {
+    "cid": "C006",
+    "f_from": 1390,
+    "f_to": 1480
+   }
+  ],
+  "manual_kf": [
+   [
+    1300,
+    150,
+    300,
+    413,
+    400
+   ],
+   [
+    1340,
+    330,
+    295,
+    614,
+    430
+   ],
+   [
+    1485,
+    1588,
+    398,
+    1920,
+    668
+   ],
+   [
+    1490,
+    1674,
+    400,
+    1920,
+    670
+   ],
+   [
+    1495,
+    1757,
+    402,
+    1920,
+    670
+   ],
+   [
+    1500,
+    1840,
+    405,
+    1920,
+    672
+   ]
+  ],
+  "occluded": [],
+  "origin_zone": "TIMUR",
+  "exit_zone": "BARAT",
+  "confidence": "high",
+  "evidence": "Emerges from behind T1 trailer in TIMUR far lane f1300 (strip x0-760 f1290-1335); moves right through KOTAK top lane (B f1370-1475); cab passes pillars f1460; rear exits right edge ~f1500-1505 (strip x1500-1920 f1440-1510).",
+  "notes": "White box truck, front axle + rear tandem (3 axles, x1 crop f1450) -> TB. Moves opposite to T1/T2/W."
+ },
+ {
+  "key": "V1-s4-14",
+  "cls": "TB",
+  "first_frame": 1490,
+  "last_frame": 1550,
+  "segments": [
+   {
+    "cid": "C176",
+    "f_from": 1490,
+    "f_to": 1550
+   }
+  ],
+  "manual_kf": [],
+  "occluded": [],
+  "origin_zone": "TIMUR",
+  "exit_zone": "STILL_IN_ZONE",
+  "confidence": "low",
+  "evidence": "Red-cab silver tanker emerges from behind left sign at x~10-300 f1490 and moves right in TIMUR far lane (cid C176 f1490-1550; strips x0-960 f1480-1550); at f1550 front at x~690, bottom edge ~y464 on TIMUR/KOTAK border.",
+  "notes": "Tanker, >2 axles. Earlier part (f<1490) hidden behind left sign/pillars. Exit zone borderline: STILL_IN_ZONE (TIMUR)."
+ }
+]

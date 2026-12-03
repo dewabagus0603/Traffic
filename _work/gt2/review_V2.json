@@ -1,0 +1,915 @@
+[
+ {
+  "op": "kf",
+  "gid": "V2-02",
+  "kf": [
+   [
+    425,
+    1123.3,
+    283.8,
+    1295.0,
+    392.0
+   ],
+   [
+    430,
+    1131.7,
+    282.7,
+    1302.0,
+    384.0
+   ],
+   [
+    435,
+    1140.0,
+    281.5,
+    1309.0,
+    376.0
+   ],
+   [
+    440,
+    1148.3,
+    280.3,
+    1316.0,
+    368.0
+   ],
+   [
+    445,
+    1156.7,
+    279.2,
+    1323.0,
+    360.0
+   ],
+   [
+    450,
+    1165.0,
+    278.0,
+    1330.0,
+    352.0
+   ],
+   [
+    455,
+    1173.3,
+    276.7,
+    1335.8,
+    358.3
+   ],
+   [
+    460,
+    1181.7,
+    275.3,
+    1341.7,
+    364.7
+   ],
+   [
+    465,
+    1190.0,
+    274.0,
+    1347.5,
+    371.0
+   ],
+   [
+    470,
+    1198.3,
+    272.7,
+    1353.3,
+    377.3
+   ],
+   [
+    475,
+    1206.7,
+    271.3,
+    1359.2,
+    383.7
+   ],
+   [
+    480,
+    1215.0,
+    270.0,
+    1365.0,
+    390.0
+   ],
+   [
+    485,
+    1225.0,
+    273.3,
+    1370.8,
+    389.2
+   ],
+   [
+    490,
+    1235.0,
+    276.7,
+    1376.7,
+    388.3
+   ],
+   [
+    495,
+    1245.0,
+    280.0,
+    1382.5,
+    387.5
+   ],
+   [
+    500,
+    1255.0,
+    283.3,
+    1388.3,
+    386.7
+   ],
+   [
+    505,
+    1265.0,
+    286.7,
+    1394.2,
+    385.8
+   ],
+   [
+    510,
+    1275.0,
+    290.0,
+    1400.0,
+    385.0
+   ],
+   [
+    515,
+    1282.5,
+    290.5,
+    1405.8,
+    385.0
+   ],
+   [
+    520,
+    1290.0,
+    291.0,
+    1411.7,
+    385.0
+   ],
+   [
+    525,
+    1297.5,
+    291.5,
+    1417.5,
+    385.0
+   ],
+   [
+    530,
+    1305.0,
+    292.0,
+    1423.3,
+    385.0
+   ],
+   [
+    535,
+    1312.5,
+    292.5,
+    1429.2,
+    385.0
+   ],
+   [
+    540,
+    1320.0,
+    293.0,
+    1435.0,
+    385.0
+   ],
+   [
+    545,
+    1315.5,
+    296.0,
+    1442.0,
+    386.0
+   ],
+   [
+    555,
+    1321,
+    287,
+    1451,
+    387
+   ],
+   [
+    560,
+    1325,
+    286,
+    1451,
+    385
+   ],
+   [
+    565,
+    1335,
+    286,
+    1467,
+    385
+   ],
+   [
+    570,
+    1341,
+    286,
+    1469,
+    385
+   ],
+   [
+    575,
+    1349,
+    285,
+    1473,
+    383
+   ],
+   [
+    580,
+    1359,
+    285,
+    1485,
+    383
+   ],
+   [
+    585,
+    1373,
+    285,
+    1487,
+    383
+   ],
+   [
+    590,
+    1373,
+    286,
+    1497,
+    383
+   ],
+   [
+    595,
+    1391,
+    286,
+    1499,
+    383
+   ],
+   [
+    600,
+    1397,
+    285,
+    1501,
+    381
+   ],
+   [
+    605,
+    1403,
+    285,
+    1507,
+    381
+   ],
+   [
+    610,
+    1413,
+    285,
+    1513,
+    381
+   ],
+   [
+    615,
+    1415,
+    286,
+    1519,
+    381
+   ],
+   [
+    620,
+    1425,
+    286,
+    1525,
+    381
+   ],
+   [
+    625,
+    1429,
+    286,
+    1535,
+    381
+   ],
+   [
+    630,
+    1435,
+    287,
+    1541,
+    381
+   ],
+   [
+    635,
+    1447,
+    287,
+    1547,
+    381
+   ],
+   [
+    640,
+    1449,
+    285,
+    1551,
+    379
+   ],
+   [
+    645,
+    1453,
+    286,
+    1557,
+    379
+   ],
+   [
+    650,
+    1459,
+    286,
+    1551,
+    379
+   ],
+   [
+    655,
+    1465,
+    286,
+    1551,
+    379
+   ],
+   [
+    660,
+    1473,
+    287,
+    1549,
+    379
+   ],
+   [
+    665,
+    1481,
+    287,
+    1577,
+    379
+   ],
+   [
+    670,
+    1487,
+    287,
+    1583,
+    379
+   ],
+   [
+    675,
+    1495,
+    288,
+    1589,
+    379
+   ],
+   [
+    680,
+    1499,
+    286,
+    1595,
+    377
+   ],
+   [
+    685,
+    1507,
+    287,
+    1599,
+    377
+   ],
+   [
+    690,
+    1515,
+    287,
+    1605,
+    377
+   ],
+   [
+    695,
+    1521,
+    287,
+    1609,
+    377
+   ],
+   [
+    700,
+    1529,
+    288,
+    1619,
+    377
+   ],
+   [
+    705,
+    1535,
+    290,
+    1625,
+    379
+   ],
+   [
+    710,
+    1543,
+    290,
+    1629,
+    379
+   ],
+   [
+    715,
+    1563,
+    291,
+    1637,
+    379
+   ],
+   [
+    720,
+    1565,
+    291,
+    1643,
+    379
+   ],
+   [
+    725,
+    1565,
+    291,
+    1649,
+    379
+   ],
+   [
+    730,
+    1569,
+    292,
+    1657,
+    379
+   ],
+   [
+    735,
+    1575,
+    292,
+    1663,
+    379
+   ],
+   [
+    740,
+    1581,
+    292,
+    1669,
+    379
+   ],
+   [
+    745,
+    1587,
+    295,
+    1675,
+    381
+   ],
+   [
+    750,
+    1595,
+    295,
+    1681,
+    381
+   ],
+   [
+    755,
+    1603,
+    295,
+    1689,
+    381
+   ],
+   [
+    760,
+    1609,
+    296,
+    1695,
+    381
+   ],
+   [
+    765,
+    1615,
+    296,
+    1699,
+    381
+   ],
+   [
+    770,
+    1621,
+    297,
+    1705,
+    381
+   ],
+   [
+    775,
+    1627,
+    297,
+    1707,
+    381
+   ],
+   [
+    780,
+    1633,
+    297,
+    1725,
+    381
+   ],
+   [
+    785,
+    1641,
+    300,
+    1731,
+    383
+   ],
+   [
+    790,
+    1645,
+    300,
+    1737,
+    383
+   ],
+   [
+    795,
+    1653,
+    300,
+    1743,
+    383
+   ],
+   [
+    800,
+    1659,
+    301,
+    1749,
+    383
+   ],
+   [
+    805,
+    1665,
+    303,
+    1755,
+    385
+   ],
+   [
+    810,
+    1671,
+    303,
+    1761,
+    385
+   ],
+   [
+    815,
+    1677,
+    304,
+    1767,
+    385
+   ],
+   [
+    820,
+    1685,
+    304,
+    1771,
+    385
+   ],
+   [
+    825,
+    1691,
+    306,
+    1773,
+    387
+   ],
+   [
+    830,
+    1697,
+    307,
+    1779,
+    387
+   ],
+   [
+    835,
+    1709,
+    307,
+    1785,
+    387
+   ],
+   [
+    840,
+    1709,
+    307,
+    1791,
+    387
+   ],
+   [
+    845,
+    1713,
+    308,
+    1797,
+    387
+   ],
+   [
+    850,
+    1717,
+    308,
+    1803,
+    387
+   ],
+   [
+    855,
+    1723,
+    311,
+    1807,
+    389
+   ],
+   [
+    860,
+    1729,
+    311,
+    1813,
+    389
+   ],
+   [
+    865,
+    1735,
+    311,
+    1819,
+    389
+   ],
+   [
+    870,
+    1739,
+    312,
+    1819,
+    389
+   ],
+   [
+    875,
+    1743,
+    312,
+    1819,
+    389
+   ],
+   [
+    880,
+    1749,
+    312,
+    1819,
+    389
+   ],
+   [
+    885,
+    1753,
+    313,
+    1839,
+    389
+   ],
+   [
+    890,
+    1743,
+    315,
+    1841,
+    391
+   ],
+   [
+    895,
+    1745,
+    315,
+    1845,
+    391
+   ],
+   [
+    900,
+    1747,
+    315,
+    1849,
+    391
+   ],
+   [
+    905,
+    1751,
+    317,
+    1853,
+    393
+   ],
+   [
+    910,
+    1753,
+    317,
+    1853,
+    393
+   ],
+   [
+    915,
+    1757,
+    317,
+    1853,
+    393
+   ],
+   [
+    920,
+    1781,
+    317,
+    1853,
+    393
+   ],
+   [
+    925,
+    1785,
+    317,
+    1853,
+    393
+   ],
+   [
+    930,
+    1789,
+    319,
+    1853,
+    395
+   ],
+   [
+    935,
+    1793,
+    319,
+    1869,
+    395
+   ],
+   [
+    940,
+    1797,
+    319,
+    1871,
+    395
+   ]
+  ],
+  "evidence": "Brown 3-axle tarp dump truck is NOT gone at f420: viewed f300-540 step 30 and f450,480,510,540,600,700,800,900,935 (full-res crops). It continues slowly right along the far SELATAN lane behind red tronton V2-09 (f425-445), then to x~1790-1870 by f900-935 where it disappears behind gate poles/trees (~f940). Boxes f425-545 hand-fitted from f450/480/510/540 crops, f550-940 from background-diff blobs (dilation shrunk) and overlay-checked on 9 frames."
+ },
+ {
+  "op": "set",
+  "gid": "V2-02",
+  "field": "last_frame",
+  "value": 940,
+  "evidence": "truck last visible f935, hidden behind right gate poles/trees from ~f940 (f885-945 crops)"
+ },
+ {
+  "op": "occluded",
+  "gid": "V2-02",
+  "spans": [
+   [
+    935,
+    940
+   ]
+  ]
+ },
+ {
+  "op": "set",
+  "gid": "V2-02",
+  "field": "exit_zone",
+  "value": "SELATAN",
+  "evidence": "unchanged: bottom-centre stays in SELATAN far lane f425-940; exits right edge behind poles"
+ },
+ {
+  "op": "kf",
+  "gid": "V2-09",
+  "kf": [
+   [
+    410,
+    1142.0,
+    335.0,
+    1890,
+    665.0
+   ],
+   [
+    415,
+    1108.0,
+    330.0,
+    1850,
+    656.0
+   ],
+   [
+    420,
+    1075.0,
+    325.0,
+    1805,
+    648.0
+   ],
+   [
+    425,
+    1042.0,
+    320.0,
+    1755,
+    639.0
+   ],
+   [
+    430,
+    1013.0,
+    311.0,
+    1710,
+    622.0
+   ],
+   [
+    435,
+    982.0,
+    301.0,
+    1650,
+    610.0
+   ],
+   [
+    440,
+    951.0,
+    295.0,
+    1605,
+    625.0
+   ]
+  ],
+  "evidence": "f395-441 full-res crops (x1450-1920,y420-760): trailer rear is at x~1850 (f415), 1755 (f425), 1670 (f433), 1595 (f441), but GT x2 was 1708/1642/~1600/~1551 (60-160 px short). x2 corrected for f410-440; x1,y1,y2 unchanged."
+ },
+ {
+  "op": "set",
+  "gid": "V2-04",
+  "field": "origin_zone",
+  "value": "SELATAN",
+  "evidence": "f0-60 crops: white flatbed pickup first visible f15 above brown truck bed at x480-576 moving left ~6.5 px/f; back-extrapolated x~625 at f0 (vertex 660,300), nothing visible right of truck cab (x>770) at f0-10 so it is hidden behind the truck bed. Only plausible source = SELATAN far lane (through-road from right). Not KOTAK (ground y~298 above KOTAK edge). Low confidence kept."
+ },
+ {
+  "op": "set",
+  "gid": "V2-04",
+  "field": "confidence",
+  "value": "low",
+  "evidence": "origin inferred (hidden behind V2-02 at f0-15)"
+ },
+ {
+  "op": "set",
+  "gid": "V2-05",
+  "field": "origin_zone",
+  "value": "SELATAN",
+  "evidence": "f25-60 crops: red motorbike emerges at f45 (x296-340,y272-322) from behind the left end of brown truck V2-02 bed and the white pickup, ~8 px/f leftward -> back-extrapolated x~680 at f0 (vertex). Ground y<KOTAK edge (y~387 at x318) so TIMUR zone when first seen; came from behind the truck from the vertex = SELATAN, same as V2-04. Low confidence kept."
+ },
+ {
+  "op": "set",
+  "gid": "V2-05",
+  "field": "confidence",
+  "value": "low",
+  "evidence": "origin inferred; hidden f0-44"
+ },
+ {
+  "op": "set",
+  "gid": "V2-08",
+  "field": "origin_zone",
+  "value": "SELATAN",
+  "evidence": "f120-350 crops: dark SUV first appears f130-140 at x1888-1920,y388-428 emerging from behind the right gate poles, drives slowly down-left (0.8 px/f x, 0.4 px/f y) to (1697-1789,448-516) at f340, bottom-centre stays above line (660,300)-(1820,610) = SELATAN."
+ },
+ {
+  "op": "set",
+  "gid": "V2-08",
+  "field": "exit_zone",
+  "value": "STILL_IN_ZONE",
+  "evidence": "f340-352 SUV is behind the red-cab nose of V2-09 and hidden from f355 by its tarp trailer (f355-440). Checked f395-441 (x1450-1920,y420-760) and f436-560 (x1100-1920,y330-700) and unmatched motion blobs f350-900: no dark car reappears anywhere (no KOTAK/BARAT arrival seen, nothing left near gate). Fate unknown; kept STILL_IN_ZONE (never seen leaving SELATAN)."
+ },
+ {
+  "op": "set",
+  "gid": "V2-08",
+  "field": "confidence",
+  "value": "low",
+  "evidence": "exit unobserved (hidden f355-440, not seen afterwards)"
+ },
+ {
+  "op": "set",
+  "gid": "V2-15",
+  "field": "cls",
+  "value": "KS",
+  "evidence": "f1130-1190 zoomed crops: cab-over red cab, tall white box ~1.6x cab length+overhang, long wheelbase, two axle positions; rear shows two dark close tyre masses (likely dual) at f1170-1180 but motion blur does not resolve fully. Canter/Colt-Diesel-class box truck -> KS rather than 4-wheel light box MP."
+ },
+ {
+  "op": "set",
+  "gid": "V2-15",
+  "field": "confidence",
+  "value": "low",
+  "evidence": "dual rear tyres suggested, not certain"
+ },
+ {
+  "op": "set",
+  "gid": "V2-17",
+  "field": "cls",
+  "value": "KS",
+  "evidence": "f1330-1440 zoomed crops incl. f1410-1440 rear view: rigid tarp-covered box body (~2x cab), only 2 wheel groups on near side (front under cab + one rear group at rear overhang), no tandem pair visible and no articulation -> 2-axle KS. A hidden 3rd axle behind the side skirt cannot be excluded."
+ },
+ {
+  "op": "set",
+  "gid": "V2-17",
+  "field": "confidence",
+  "value": "low",
+  "evidence": "axle count from side view only"
+ },
+ {
+  "op": "set",
+  "gid": "V2-18",
+  "field": "exit_zone",
+  "value": "KOTAK",
+  "evidence": "f1535/f1557 with zones: truck moves right (TIMUR->vertex of TIMUR/KOTAK/SELATAN at (660,300)); at f1557 rear wheels (x~620-690,y~318) at/just below the vertex, cab wheels (x~827,y~320) already above the KOTAK/SELATAN diagonal; bbox bottom-centre (718,340; shadow-inflated, true ground ~318-320) is inside KOTAK by ~4-25 px. Cannot be TIMUR (origin, TIMUR apex ends x=660). Video ends before it clears the vertex; truck would enter SELATAN within a few frames."
+ },
+ {
+  "op": "set",
+  "gid": "V2-18",
+  "field": "confidence",
+  "value": "low",
+  "evidence": "exit borderline KOTAK/SELATAN at video end"
+ },
+ {
+  "op": "set",
+  "gid": "V2-03",
+  "field": "cls",
+  "value": "TB",
+  "evidence": "f0,15,30,45 zoomed: two rear axle wheel sets visible (big dual wheel at x~190 and a second behind at x~110 in the rear bogie) = tandem rear -> >=3 axles with front axle off-screen; tipper bed. Origin UTARA (bottom-centre below line (0,450)-(600,900)), leaves left edge f~90 inside UTARA."
+ },
+ {
+  "op": "set",
+  "gid": "V2-01",
+  "field": "cls",
+  "value": "MP",
+  "evidence": "f0-545 + f560,700,1000,1550 viewed: dark flatbed pickup is in KOTAK at f0, drives left along the near/centre lane into the TIMUR road and parks at x~160-330,y~250-360 from f~545 (brake lights) and stays there to f1550. KOTAK_AT_START->TIMUR consistent with user decision."
+ }
+]

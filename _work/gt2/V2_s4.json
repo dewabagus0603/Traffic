@@ -1,0 +1,821 @@
+[
+ {
+  "key": "V2-s4-01",
+  "cls": "TB",
+  "first_frame": 1150,
+  "last_frame": 1250,
+  "segments": [
+   {
+    "cid": "C101",
+    "f_from": 1160,
+    "f_to": 1195
+   },
+   {
+    "cid": "C128",
+    "f_from": 1205,
+    "f_to": 1225
+   },
+   {
+    "cid": "C128",
+    "f_from": 1240,
+    "f_to": 1240
+   },
+   {
+    "cid": "C128",
+    "f_from": 1250,
+    "f_to": 1250
+   }
+  ],
+  "manual_kf": [
+   [
+    1150,
+    204,
+    122,
+    715,
+    397
+   ],
+   [
+    1155,
+    173,
+    113,
+    665,
+    382
+   ],
+   [
+    1200,
+    0,
+    60,
+    298,
+    262
+   ],
+   [
+    1230,
+    0,
+    56,
+    120,
+    213
+   ],
+   [
+    1235,
+    0,
+    56,
+    93,
+    203
+   ],
+   [
+    1245,
+    0,
+    57,
+    40,
+    178
+   ]
+  ],
+  "occluded": [],
+  "origin_zone": "BARAT",
+  "exit_zone": "TIMUR",
+  "confidence": "high",
+  "evidence": "Orange/yellow tractor + long box semi-trailer (tandem rear axles). Origin traced back: enters at right edge by gate pillars f1030 (strip f1000-1110 step10), crosses KOTAK; f1150-1250 leaves left edge on far road (TIMUR).",
+  "notes": "Cab leaves left edge ~f1185, trailer rear exits ~f1252. Parked dark pickup C001 not counted."
+ },
+ {
+  "key": "V2-s4-02",
+  "cls": "KS",
+  "first_frame": 1150,
+  "last_frame": 1285,
+  "segments": [
+   {
+    "cid": "C119",
+    "f_from": 1150,
+    "f_to": 1160
+   },
+   {
+    "cid": "C098",
+    "f_from": 1165,
+    "f_to": 1170
+   },
+   {
+    "cid": "C098",
+    "f_from": 1185,
+    "f_to": 1285
+   }
+  ],
+  "manual_kf": [
+   [
+    1270,
+    0,
+    117,
+    106,
+    204
+   ],
+   [
+    1175,
+    671,
+    300,
+    886,
+    440
+   ],
+   [
+    1180,
+    624,
+    286,
+    829,
+    421
+   ]
+  ],
+  "occluded": [],
+  "origin_zone": "BARAT",
+  "exit_zone": "TIMUR",
+  "confidence": "low",
+  "evidence": "Red-cab white box truck enters right edge/BARAT ~f1112 (strip f1060-1150 step 5 x960-1920), crosses KOTAK, runs left on far road and leaves left edge ~f1288.",
+  "notes": "2-axle with dual rear tyres, box ~1.5-2x cab; KS vs MP (light box) borderline."
+ },
+ {
+  "key": "V2-s4-03",
+  "cls": "SM",
+  "first_frame": 1150,
+  "last_frame": 1275,
+  "segments": [
+   {
+    "cid": "C099",
+    "f_from": 1155,
+    "f_to": 1265
+   }
+  ],
+  "manual_kf": [
+   [
+    1150,
+    1209,
+    411,
+    1250,
+    455
+   ],
+   [
+    1270,
+    1706,
+    554,
+    1802,
+    625
+   ]
+  ],
+  "occluded": [
+   [
+    1275,
+    1275
+   ]
+  ],
+  "origin_zone": "SELATAN",
+  "exit_zone": "BARAT",
+  "confidence": "high",
+  "evidence": "Origin: rider emerges from yard gate beside concrete barrier ~f860-1000 at road edge (y~330-360, SELATAN), creeps along road edge, hidden behind yellow trailer f1060-1112, resumes f1114 (strip f860-1060 step 20). Exit: rides right, enters BARAT (x>1700) f1265 and hides behind gate pillars f1270-1275.",
+  "notes": "Slow rider with dark/grey jacket; not the white scooter that left ~f1140."
+ },
+ {
+  "key": "V2-s4-04",
+  "cls": "SM",
+  "first_frame": 1220,
+  "last_frame": 1325,
+  "segments": [],
+  "manual_kf": [
+   [
+    1220,
+    1668,
+    650,
+    1815,
+    752
+   ],
+   [
+    1225,
+    1490,
+    657,
+    1634,
+    753
+   ],
+   [
+    1230,
+    1364,
+    586,
+    1466,
+    704
+   ],
+   [
+    1235,
+    1207,
+    544,
+    1321,
+    615
+   ],
+   [
+    1240,
+    1080,
+    516,
+    1182,
+    592
+   ],
+   [
+    1245,
+    965,
+    492,
+    1059,
+    566
+   ],
+   [
+    1250,
+    865,
+    445,
+    949,
+    529
+   ],
+   [
+    1255,
+    770,
+    415,
+    848,
+    494
+   ],
+   [
+    1260,
+    683,
+    387,
+    755,
+    462
+   ],
+   [
+    1265,
+    604,
+    358,
+    668,
+    432
+   ],
+   [
+    1270,
+    531,
+    327,
+    596,
+    406
+   ],
+   [
+    1275,
+    466,
+    310,
+    516,
+    384
+   ],
+   [
+    1280,
+    399,
+    301,
+    450,
+    360
+   ],
+   [
+    1285,
+    341,
+    277,
+    389,
+    339
+   ],
+   [
+    1290,
+    286,
+    254,
+    335,
+    316
+   ],
+   [
+    1295,
+    235,
+    238,
+    292,
+    305
+   ],
+   [
+    1300,
+    185,
+    224,
+    235,
+    290
+   ],
+   [
+    1305,
+    148,
+    222,
+    200,
+    268
+   ],
+   [
+    1310,
+    100,
+    196,
+    145,
+    254
+   ],
+   [
+    1320,
+    34,
+    176,
+    52,
+    216
+   ],
+   [
+    1325,
+    0,
+    164,
+    20,
+    200
+   ]
+  ],
+  "occluded": [
+   [
+    1315,
+    1315
+   ]
+  ],
+  "origin_zone": "BARAT",
+  "exit_zone": "TIMUR",
+  "confidence": "high",
+  "evidence": "First visible f1220 emerging from behind the gate-pillar bars at x~1670-1815,y~650-750 (BARAT; hidden f1195-1215 by bars/right edge, crops x1500-1920 step5). Rides left across KOTAK, then far road; f1290-1310 passes behind/above parked pickup (head visible), hidden by pole f1315, last bits at left edge f1320-1325 (strip crops x0-440 step 5). f1330 empty.",
+  "notes": "Green/yellow jacket rider, light-weight motorcycle. Detector cands sparse so boxes are manual (some estimated from cand C134-C148)."
+ },
+ {
+  "key": "V2-s4-05",
+  "cls": "KS",
+  "first_frame": 1300,
+  "last_frame": 1505,
+  "segments": [],
+  "manual_kf": [
+   [
+    1300,
+    1711,
+    543,
+    1920,
+    745
+   ],
+   [
+    1305,
+    1576,
+    472,
+    1920,
+    766
+   ],
+   [
+    1310,
+    1464,
+    448,
+    1920,
+    761
+   ],
+   [
+    1315,
+    1390,
+    418,
+    1920,
+    753
+   ],
+   [
+    1320,
+    1287,
+    396,
+    1920,
+    748
+   ],
+   [
+    1325,
+    1191,
+    373,
+    1920,
+    736
+   ],
+   [
+    1330,
+    1091,
+    349,
+    1902,
+    694
+   ],
+   [
+    1335,
+    1014,
+    330,
+    1770,
+    657
+   ],
+   [
+    1340,
+    941,
+    313,
+    1655,
+    623
+   ],
+   [
+    1345,
+    874,
+    296,
+    1536,
+    589
+   ],
+   [
+    1350,
+    810,
+    280,
+    1437,
+    538
+   ],
+   [
+    1355,
+    751,
+    265,
+    1346,
+    526
+   ],
+   [
+    1360,
+    694,
+    252,
+    1257,
+    505
+   ],
+   [
+    1365,
+    641,
+    239,
+    1173,
+    482
+   ],
+   [
+    1370,
+    589,
+    226,
+    1092,
+    460
+   ],
+   [
+    1375,
+    540,
+    214,
+    1024,
+    438
+   ],
+   [
+    1380,
+    500,
+    203,
+    955,
+    418
+   ],
+   [
+    1385,
+    459,
+    196,
+    892,
+    400
+   ],
+   [
+    1390,
+    416,
+    186,
+    831,
+    382
+   ],
+   [
+    1395,
+    390,
+    175,
+    776,
+    365
+   ],
+   [
+    1400,
+    351,
+    166,
+    723,
+    364
+   ],
+   [
+    1405,
+    320,
+    154,
+    672,
+    347
+   ],
+   [
+    1410,
+    294,
+    148,
+    624,
+    336
+   ],
+   [
+    1415,
+    250,
+    141,
+    573,
+    327
+   ],
+   [
+    1420,
+    216,
+    130,
+    530,
+    315
+   ],
+   [
+    1425,
+    190,
+    125,
+    492,
+    318
+   ],
+   [
+    1430,
+    160,
+    112,
+    451,
+    305
+   ],
+   [
+    1435,
+    134,
+    100,
+    414,
+    298
+   ],
+   [
+    1440,
+    105,
+    105,
+    377,
+    300
+   ],
+   [
+    1445,
+    75,
+    89,
+    342,
+    300
+   ],
+   [
+    1450,
+    48,
+    87,
+    325,
+    300
+   ],
+   [
+    1455,
+    20,
+    81,
+    295,
+    255
+   ],
+   [
+    1460,
+    0,
+    75,
+    235,
+    240
+   ],
+   [
+    1465,
+    1,
+    70,
+    216,
+    237
+   ],
+   [
+    1470,
+    0,
+    64,
+    191,
+    228
+   ],
+   [
+    1475,
+    0,
+    62,
+    164,
+    219
+   ],
+   [
+    1480,
+    0,
+    62,
+    138,
+    212
+   ],
+   [
+    1485,
+    0,
+    62,
+    105,
+    205
+   ],
+   [
+    1490,
+    0,
+    70,
+    82,
+    190
+   ],
+   [
+    1495,
+    0,
+    70,
+    55,
+    180
+   ],
+   [
+    1500,
+    0,
+    75,
+    30,
+    170
+   ],
+   [
+    1505,
+    0,
+    80,
+    10,
+    140
+   ]
+  ],
+  "occluded": [],
+  "origin_zone": "BARAT",
+  "exit_zone": "TIMUR",
+  "confidence": "low",
+  "evidence": "Dark blue/green tarp truck appears behind gate-pillar bars at right edge f1300 (x1711-1920,y543-745, BARAT) -> f1305 cab visible; crosses KOTAK (f1320-1380) and far road to far left; tail still visible at x<30 f1500, sliver f1505, gone f1510 (crops x0-450,y40-300 step 5).",
+  "notes": "Axle count: only 2 axle positions visible on side (front under cab + ONE rear wheel set, f1335-1375 zoomed crops), long rigid body ~2x cab length+rear overhang -> classed KS (old GT said TB). If dual-rear hidden axle exists it would be TB. Boxes from background-diff blobs (bottom corrected for shadow) for f1300-1420, manual after."
+ },
+ {
+  "key": "V2-s4-06",
+  "cls": "TB",
+  "first_frame": 1380,
+  "last_frame": 1557,
+  "segments": [
+   {
+    "cid": "C152",
+    "f_from": 1380,
+    "f_to": 1430
+   },
+   {
+    "cid": "C158",
+    "f_from": 1490,
+    "f_to": 1510
+   }
+  ],
+  "manual_kf": [
+   [
+    1435,
+    10,
+    78,
+    202,
+    205
+   ],
+   [
+    1440,
+    0,
+    80,
+    225,
+    207
+   ],
+   [
+    1445,
+    0,
+    82,
+    248,
+    212
+   ],
+   [
+    1450,
+    0,
+    84,
+    271,
+    218
+   ],
+   [
+    1455,
+    0,
+    98,
+    294,
+    224
+   ],
+   [
+    1460,
+    60,
+    115,
+    316,
+    236
+   ],
+   [
+    1465,
+    82,
+    112,
+    338,
+    243
+   ],
+   [
+    1470,
+    107,
+    110,
+    363,
+    248
+   ],
+   [
+    1475,
+    128,
+    107,
+    384,
+    253
+   ],
+   [
+    1480,
+    154,
+    111,
+    410,
+    259
+   ],
+   [
+    1485,
+    179,
+    115,
+    435,
+    267
+   ],
+   [
+    1515,
+    340,
+    150,
+    602,
+    300
+   ],
+   [
+    1520,
+    369,
+    156,
+    637,
+    306
+   ],
+   [
+    1525,
+    400,
+    156,
+    675,
+    312
+   ],
+   [
+    1530,
+    419,
+    162,
+    700,
+    319
+   ],
+   [
+    1535,
+    450,
+    169,
+    731,
+    325
+   ],
+   [
+    1540,
+    475,
+    175,
+    762,
+    325
+   ],
+   [
+    1545,
+    500,
+    181,
+    794,
+    331
+   ],
+   [
+    1550,
+    531,
+    181,
+    819,
+    338
+   ],
+   [
+    1555,
+    562,
+    194,
+    844,
+    340
+   ],
+   [
+    1557,
+    575,
+    194,
+    862,
+    340
+   ]
+  ],
+  "occluded": [],
+  "origin_zone": "TIMUR",
+  "exit_zone": "KOTAK",
+  "confidence": "low",
+  "evidence": "Enters at the left frame edge f1380 (white/orange cab front at x0-30,y100-165, TIMUR) (crops x0-260 step 5 f1360-1395: nothing at f1360-1375); moves right ~4.6 px/f, passes behind the dark tarp truck f1435-1455 (cab re-emerges f1460, C158), at f1557 box [575,194,862,340], ground contact ~(718,340) just below the SELATAN/TIMUR diagonal = KOTAK.",
+  "notes": "Cab-over (white/orange cab) with tan/green tarp body; 3 axles visible (single front + two close rear wheels f1500-1520) -> TB (tronton). Position f1435-1485 amodal (partly hidden behind tarp truck). Border KOTAK/SELATAN at end."
+ }
+]

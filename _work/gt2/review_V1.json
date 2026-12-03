@@ -1,0 +1,950 @@
+[
+ {
+  "op": "set",
+  "gid": "V1-02",
+  "field": "exit_zone",
+  "value": "BARAT",
+  "evidence": "raw f560-720 step20: blue-cab white box trailer rides right along the lane next to the fence (ground y~555-600 at x1500-1700, zone KOTAK->BARAT lane), cab leaves frame right at ~f690-700 while trailer rear still at x~1470 f700; not on the far road (SELATAN band y<570 at x>1844). After f720 hidden behind orange tronton V1-17 (moving opposite), nothing left on far road f740-820. Old 'SELATAN' wrong."
+ },
+ {
+  "op": "kf",
+  "gid": "V1-02",
+  "kf": [
+   [
+    660,
+    1223,
+    400,
+    1920,
+    605
+   ],
+   [
+    670,
+    1280,
+    395,
+    1920,
+    600
+   ],
+   [
+    680,
+    1337,
+    390,
+    1920,
+    598
+   ],
+   [
+    690,
+    1400,
+    388,
+    1920,
+    596
+   ],
+   [
+    700,
+    1472,
+    385,
+    1920,
+    595
+   ],
+   [
+    710,
+    1540,
+    385,
+    1920,
+    595
+   ],
+   [
+    720,
+    1610,
+    385,
+    1920,
+    595
+   ]
+  ],
+  "evidence": "trailer rear edge measured on raw f660(x1223) f680(1337) f700(1472) crop; GT boxes ended at f660 (occluded 665-700) though truck is still visible/partly hidden till ~f720."
+ },
+ {
+  "op": "occluded",
+  "gid": "V1-02",
+  "spans": [
+   [
+    705,
+    720
+   ]
+  ]
+ },
+ {
+  "op": "set",
+  "gid": "V1-02",
+  "field": "last_frame",
+  "value": 720,
+  "evidence": "trailer rear still visible at f700, f710-720 hidden behind orange tronton V1-17 cab/tarp."
+ },
+ {
+  "op": "set",
+  "gid": "V1-02",
+  "field": "confidence",
+  "value": "high",
+  "evidence": "origin: f0 at left edge x22-254 on TIMUR road moving right; path f0-700 continuous (f560-700 viewed); exit right edge toward BARAT gate lane."
+ },
+ {
+  "op": "set",
+  "gid": "V1-03",
+  "field": "origin_zone",
+  "value": "SELATAN",
+  "evidence": "raw f0-180 (step30) + f200-440: green-cab brown dump truck is at far road x1283-1500 at f0 (bottom-centre ~(1390,475) inside SELATAN polygon, lower edge y~481) and creeps LEFT/towards camera (x1283 f0, 1240 f90, 1175 f150, 1127 f200, ~1020 f290) -> it came from the SELATAN far road, not KOTAK_AT_START."
+ },
+ {
+  "op": "set",
+  "gid": "V1-03",
+  "field": "exit_zone",
+  "value": "UTARA",
+  "evidence": "raw f760-900 step20: truck moves left/down, wheels at ~(370,830) f820 which is inside UTARA polygon; passes behind the tree and leaves frame left f860-880."
+ },
+ {
+  "op": "set",
+  "gid": "V1-03",
+  "field": "confidence",
+  "value": "high",
+  "evidence": "origin SELATAN (moving left from far road from f0), exit UTARA seen f760-880."
+ },
+ {
+  "op": "merge",
+  "gids": [
+   "V1-04",
+   "V1-11",
+   "V1-13"
+  ],
+  "evidence": "ONE motorbike: V1-04 rider (dark, white helmet) rides right x250->372 f0-60 and goes behind the camera-facing dump truck V1-07 (x430-575, f70-185); same rider re-emerges at f185 at x550 right of that truck (V1-11) with matching speed ~1.5px/f; V1-11 rides right and passes behind the green-cab dump truck V1-03 cab at f390-395 (x~905,y~440, viewed f380-450); it re-emerges at f441 from behind the dump-bed rear at x~1170 (V1-13, viewed f420-469) and rides to BARAT right edge f495."
+ },
+ {
+  "op": "occluded",
+  "gid": "V1-04",
+  "spans": [
+   [
+    62,
+    184
+   ],
+   [
+    392,
+    440
+   ]
+  ]
+ },
+ {
+  "op": "set",
+  "gid": "V1-04",
+  "field": "exit_zone",
+  "value": "BARAT",
+  "evidence": "merged chain ends x1840-1920,y568-632 f495 = BARAT polygon."
+ },
+ {
+  "op": "set",
+  "gid": "V1-04",
+  "field": "confidence",
+  "value": "high",
+  "evidence": "origin TIMUR left side f0 seen; exit BARAT seen f495; hidden gaps bridged by constant speed/appearance."
+ },
+ {
+  "op": "set",
+  "gid": "V1-06",
+  "field": "exit_zone",
+  "value": "TIMUR",
+  "evidence": "raw f205-253 step6: dark rider (white helmet, facing camera) moves left at (680,460) f225 -> (555,450) f241 and goes behind brown dump truck; frame-diff blobs show a left-moving small object at x127 f295, x56 f300, x26 f305, x0 f310-315 on y~355-400 = TIMUR zone edge. So V1-06 leaves TIMUR left edge ~f312."
+ },
+ {
+  "op": "kf",
+  "gid": "V1-06",
+  "kf": [
+   [
+    241,
+    535,
+    433,
+    576,
+    496
+   ],
+   [
+    260,
+    455,
+    420,
+    500,
+    480
+   ],
+   [
+    280,
+    330,
+    400,
+    375,
+    455
+   ],
+   [
+    295,
+    115,
+    366,
+    165,
+    425
+   ],
+   [
+    300,
+    40,
+    358,
+    100,
+    410
+   ],
+   [
+    305,
+    10,
+    355,
+    70,
+    405
+   ],
+   [
+    312,
+    0,
+    352,
+    40,
+    400
+   ]
+  ],
+  "evidence": "positions: f241 seen; f295-312 from motion blobs (0-127 px) of the same left-moving rider; f260/280 interpolated behind trucks V1-07/V1-?? (hidden)."
+ },
+ {
+  "op": "occluded",
+  "gid": "V1-06",
+  "spans": [
+   [
+    243,
+    293
+   ]
+  ]
+ },
+ {
+  "op": "set",
+  "gid": "V1-06",
+  "field": "last_frame",
+  "value": 313,
+  "evidence": "leaves left edge ~f312 (old GT kept a box at x532 until f330)."
+ },
+ {
+  "op": "set",
+  "gid": "V1-06",
+  "field": "confidence",
+  "value": "high",
+  "evidence": "origin: enters from right edge BARAT f75-85 (viewed), exit TIMUR left edge f310 (blobs+heading)."
+ },
+ {
+  "op": "set",
+  "gid": "V1-01",
+  "field": "exit_zone",
+  "value": "SELATAN",
+  "evidence": "raw f200-440 step30 + GT f270-570: brown cargo tronton (orange cab) rides right in the plaza top, passes behind the creeping dump truck V1-03, and is seen again f320-480 on the far road strip x1150-1590 y~315-415 (bottom-centre inside SELATAN polygon, e.g. ~(1365,413) f380), then gone by f510 beyond x~1590. Not the blue-cab truck (that is V1-02)."
+ },
+ {
+  "op": "kf",
+  "gid": "V1-01",
+  "kf": [
+   [
+    330,
+    1230,
+    320,
+    1400,
+    410
+   ],
+   [
+    360,
+    1270,
+    320,
+    1430,
+    405
+   ],
+   [
+    390,
+    1320,
+    315,
+    1470,
+    410
+   ],
+   [
+    420,
+    1380,
+    315,
+    1500,
+    410
+   ],
+   [
+    450,
+    1440,
+    315,
+    1560,
+    400
+   ],
+   [
+    480,
+    1500,
+    315,
+    1595,
+    385
+   ]
+  ],
+  "evidence": "truck measured on raw f320-480 crops (x1150-1590, y315-415). GT ended f300."
+ },
+ {
+  "op": "set",
+  "gid": "V1-01",
+  "field": "last_frame",
+  "value": 485,
+  "evidence": "last seen f480 at x~1500-1595; f510 gone."
+ },
+ {
+  "op": "set",
+  "gid": "V1-01",
+  "field": "confidence",
+  "value": "low",
+  "evidence": "origin = already in centre at f0 (seen); exit SELATAN far-road strip seen f330-480, final disappearance (yard vs frame edge) not resolved."
+ },
+ {
+  "op": "set",
+  "gid": "V1-07",
+  "field": "confidence",
+  "value": "low",
+  "evidence": "raw f240-360: camera-facing brown dump truck turns left along the plaza, bed reaches left edge at y~540-600 by f360 and is hidden by the tree; exit UTARA (left-lower road) is the only road at x0,y>~640 but its wheels are never seen inside the UTARA polygon; origin unseen (emerges from behind tronton A f60-80)."
+ },
+ {
+  "op": "set",
+  "gid": "V1-08",
+  "field": "confidence",
+  "value": "high",
+  "evidence": "GT f280-400 overlay + raw: white-cab truck with grey tarp load enters from BARAT right edge (f80) and moves left along the near lane to the left-lower edge behind the tree at y~780 (inside UTARA polygon) f560-610; same road as V1-03 exit (verified f760-880)."
+ },
+ {
+  "op": "merge",
+  "gids": [
+   "V1-15",
+   "V1-18"
+  ],
+  "evidence": "Same scooter: V1-15 rides left from the gate f525-598 (raw f500-584 viewed), passes in front of the black billboard gap and in front of blue SUV V1-12 at x1195 f596, x1045 f626, x991 f654 (raw f586-646, 640-703), then hidden behind dump truck V1-03 bed (only heads visible above bed f682-710) and appears as V1-18 at x545 f690-755 heading to the left edge; it is NOT lost to KOTAK/UTARA."
+ },
+ {
+  "op": "kf",
+  "gid": "V1-15",
+  "kf": [
+   [
+    596,
+    1170,
+    525,
+    1225,
+    605
+   ],
+   [
+    626,
+    1020,
+    490,
+    1075,
+    570
+   ],
+   [
+    654,
+    965,
+    505,
+    1020,
+    585
+   ]
+  ],
+  "evidence": "positions read from raw f596/f626/f654 crops (rider+white scooter beside blue SUV)."
+ },
+ {
+  "op": "occluded",
+  "gid": "V1-15",
+  "spans": [
+   [
+    661,
+    689
+   ]
+  ]
+ },
+ {
+  "op": "set",
+  "gid": "V1-15",
+  "field": "exit_zone",
+  "value": "TIMUR",
+  "evidence": "V1-18 part leaves left edge ~f770 (raw f696-760 viewed; GT overlay f730-766 rider at x0-70,y340-400 = TIMUR)."
+ },
+ {
+  "op": "set",
+  "gid": "V1-15",
+  "field": "confidence",
+  "value": "high",
+  "evidence": "origin BARAT gate f500-525 seen; exit left edge TIMUR f~770 seen; hidden gap f661-689 bridged by heads above the bed."
+ },
+ {
+  "op": "set",
+  "gid": "V1-19",
+  "field": "origin_zone",
+  "value": "BARAT",
+  "evidence": "raw f696-760: two separate scooters side by side with own riders (f712-736). At the gate (f528-577) the lead scooter has a second person/overlapping scooter right behind it (orange/white clothing) and f622-628 shows two scooters in front of the blue SUV; so the second bike also came from the gate (BARAT) behind the billboard. Not SELATAN."
+ },
+ {
+  "op": "set",
+  "gid": "V1-19",
+  "field": "confidence",
+  "value": "low",
+  "evidence": "origin BARAT inferred (follower hidden behind lead scooter f525-690); exit TIMUR left edge seen f~770."
+ },
+ {
+  "op": "set",
+  "gid": "V1-10",
+  "field": "exit_zone",
+  "value": "BARAT",
+  "evidence": "raw f700-720 + GT f720-830: silver MPV rides right in the same lane as V1-02 (ground y~555 at x1400), hidden behind orange tronton V1-17 from f~735; lane x1780-1920 y560-650 is empty at f790 (MPV already gone) -> exits right edge through the gate lane (BARAT, y>~575), not the far-road band (SELATAN) and not KOTAK."
+ },
+ {
+  "op": "kf",
+  "gid": "V1-10",
+  "kf": [
+   [
+    720,
+    1330,
+    467,
+    1470,
+    556
+   ],
+   [
+    740,
+    1450,
+    490,
+    1600,
+    578
+   ],
+   [
+    760,
+    1580,
+    495,
+    1730,
+    588
+   ],
+   [
+    780,
+    1720,
+    500,
+    1870,
+    596
+   ],
+   [
+    795,
+    1820,
+    505,
+    1919,
+    600
+   ]
+  ],
+  "evidence": "MPV positions f700/720 read from raw; later boxes follow the V1-02 lane (wheels y~588-600 at x1650-1850) behind the orange truck."
+ },
+ {
+  "op": "set",
+  "gid": "V1-10",
+  "field": "confidence",
+  "value": "low",
+  "evidence": "origin TIMUR seen f120 at left edge; exit BARAT inferred from lane, MPV hidden f735-800."
+ },
+ {
+  "op": "set",
+  "gid": "V1-17",
+  "field": "confidence",
+  "value": "high",
+  "evidence": "raw f880-1200 step40: orange tarp tronton enters from BARAT/right (f625), moves left along the near lane to x~1100 (f920) then turns up toward the far road; f960-1200 it sits at x~1180-1320,y~320-440 with bottom-centre ~(1232,438) inside the SELATAN polygon (y 413-454 band). Exit SELATAN."
+ },
+ {
+  "op": "kf",
+  "gid": "V1-19",
+  "kf": [
+   [
+    423,
+    1830,
+    640,
+    1919,
+    760
+   ],
+   [
+    428,
+    1830,
+    630,
+    1919,
+    745
+   ],
+   [
+    434,
+    1760,
+    628,
+    1890,
+    742
+   ],
+   [
+    440,
+    1688,
+    626,
+    1803,
+    726
+   ],
+   [
+    452,
+    1611,
+    615,
+    1734,
+    690
+   ],
+   [
+    464,
+    1522,
+    599,
+    1634,
+    711
+   ],
+   [
+    476,
+    1480,
+    588,
+    1595,
+    703
+   ],
+   [
+    488,
+    1440,
+    585,
+    1555,
+    672
+   ]
+  ],
+  "evidence": "MISSED VEHICLE found by frame-diff blobs + GT overlay f420-500 + raw f440-494 (scale 2.6): cream/beige scooter, rider in blue shirt with a small child/passenger in front, emerges from behind the gate pillars at the right edge at f~423 (x1840,y700-760 = BARAT), rides left in the lane below blue SUV V1-12 (x1788 f440, 1705 f452, 1618 f464, 1557 f476, 1511 f488) and later passes the billboard gap (f622-640, white scooter + blue-shirt rider) and shows over the dump bed f696-740 as one of the two side-by-side scooters = V1-19. No GT box existed for f423-690."
+ },
+ {
+  "op": "set",
+  "gid": "V1-19",
+  "field": "first_frame",
+  "value": 423,
+  "evidence": "first visible f423-426 at the gate pillars (x~1840,y~700-760)."
+ },
+ {
+  "op": "occluded",
+  "gid": "V1-19",
+  "spans": [
+   [
+    490,
+    690
+   ]
+  ]
+ },
+ {
+  "op": "set",
+  "gid": "V1-19",
+  "field": "confidence",
+  "value": "high",
+  "evidence": "origin BARAT gate f423 seen, exit left edge (TIMUR) f~770 seen; f490-690 mostly hidden/shared with V1-15 (two scooters travelling together behind SUV/billboard/dump truck); boxes in the gap are interpolated."
+ },
+ {
+  "op": "set",
+  "gid": "V1-14",
+  "field": "exit_zone",
+  "value": "TIMUR",
+  "evidence": "raw f480-620 step14: orange-clad rider emerges from behind the white box trailer rear at x~615,y~395 (f508), rides left along the TIMUR road x463 f536, 300 f564, 142 f592, 63 f606 (inside TIMUR polygon, y~370)."
+ },
+ {
+  "op": "set",
+  "gid": "V1-14",
+  "field": "confidence",
+  "value": "low",
+  "evidence": "exit seen; origin (before f508) hidden behind white-box trailer V1-02 and dump trucks; far road f400-500 viewed (x800-1700) without a rider so SELATAN is only an inference."
+ },
+ {
+  "op": "kf",
+  "gid": "V1-16",
+  "kf": [
+   [
+    800,
+    1290,
+    371,
+    1340,
+    430
+   ],
+   [
+    845,
+    1410,
+    350,
+    1450,
+    405
+   ],
+   [
+    860,
+    1435,
+    350,
+    1475,
+    405
+   ],
+   [
+    875,
+    1465,
+    350,
+    1505,
+    405
+   ],
+   [
+    890,
+    1495,
+    350,
+    1535,
+    405
+   ],
+   [
+    920,
+    1555,
+    345,
+    1590,
+    395
+   ],
+   [
+    950,
+    1620,
+    338,
+    1660,
+    385
+   ],
+   [
+    990,
+    1695,
+    332,
+    1735,
+    375
+   ],
+   [
+    1020,
+    1750,
+    325,
+    1790,
+    370
+   ]
+  ],
+  "evidence": "raw f780-1030: rider seen at (1238,406) f780, hidden behind the orange tarp tronton V1-17 f790-840; a small dark figure appears above the tarp at x1428 f845, 1453 f860, 1483 f875, 1512 f890, 1552 f910, ~1636 f950, 1714 f990, 1769 f1020 (y 343-375, top of far road), fading into dark trees by f1035. Speed ~2-3 px/f, much slower than before; could be the same rider that slowed or a pedestrian."
+ },
+ {
+  "op": "occluded",
+  "gid": "V1-16",
+  "spans": [
+   [
+    790,
+    842
+   ]
+  ]
+ },
+ {
+  "op": "set",
+  "gid": "V1-16",
+  "field": "last_frame",
+  "value": 1030,
+  "evidence": "last glimpse f1020 at x~1770 near top-right of far road."
+ },
+ {
+  "op": "set",
+  "gid": "V1-16",
+  "field": "exit_zone",
+  "value": "SELATAN",
+  "evidence": "far-road ground point enters SELATAN polygon (x>~1700, top edge y~354) around f990; no rider seen inside KOTAK/BARAT after f800. Unresolved identity (see still_uncertain)."
+ },
+ {
+  "op": "set",
+  "gid": "V1-16",
+  "field": "confidence",
+  "value": "low",
+  "evidence": "origin TIMUR left edge f570 seen (blob at (0,321)); exit is a faint tracked dark figure f845-1020 after a 50-frame occlusion."
+ },
+ {
+  "op": "set",
+  "gid": "V1-21",
+  "field": "confidence",
+  "value": "high",
+  "evidence": "user-verified TIMUR->BARAT (f1096-1135); rider seen on raw f1106 at (908,446) moving right."
+ },
+ {
+  "op": "set",
+  "gid": "V1-23",
+  "field": "confidence",
+  "value": "low",
+  "evidence": "raw f1090-1250: rider seen at x471,y388 at f1154 emerging from behind the left flatbed trailer (V1-22) and moving right; origin before f1150 hidden behind that trailer so TIMUR is inferred."
+ },
+ {
+  "op": "kf",
+  "gid": "V1-26",
+  "kf": [
+   [
+    1390,
+    490,
+    430,
+    540,
+    505
+   ],
+   [
+    1405,
+    375,
+    420,
+    425,
+    490
+   ],
+   [
+    1420,
+    275,
+    405,
+    325,
+    475
+   ],
+   [
+    1440,
+    165,
+    362,
+    215,
+    425
+   ],
+   [
+    1450,
+    110,
+    350,
+    155,
+    410
+   ],
+   [
+    1458,
+    60,
+    342,
+    105,
+    400
+   ]
+  ],
+  "evidence": "raw f1440 tile x0-1300: single dark rider at x~190,y~393 heading left past the white van V1-24, gone at f1450-1460 at the left sign/pillar area (x<130). Old GT interpolated to (556,425) at f1490 (wrong)."
+ },
+ {
+  "op": "set",
+  "gid": "V1-26",
+  "field": "last_frame",
+  "value": 1458,
+  "evidence": "leaves left edge ~f1450-1458."
+ },
+ {
+  "op": "set",
+  "gid": "V1-26",
+  "field": "confidence",
+  "value": "high",
+  "evidence": "origin BARAT right edge f1285 seen; moving left at 7-10 px/f f1300-1375 (x1470->609), seen at x190 f1440, exit TIMUR left edge."
+ },
+ {
+  "op": "kf",
+  "gid": "V1-28",
+  "kf": [
+   [
+    1435,
+    350,
+    415,
+    395,
+    460
+   ],
+   [
+    1450,
+    260,
+    400,
+    305,
+    445
+   ],
+   [
+    1470,
+    120,
+    370,
+    165,
+    420
+   ],
+   [
+    1485,
+    30,
+    350,
+    75,
+    400
+   ],
+   [
+    1492,
+    0,
+    345,
+    35,
+    395
+   ]
+  ],
+  "evidence": "raw f1440-1500: rider is hidden behind van V1-24 (x~205-342 at f1450) while overtaking it at ~6 px/f and re-emerges to its left at x~140 f1470 (dark thing left of van), then leaves the left edge ~f1490."
+ },
+ {
+  "op": "occluded",
+  "gid": "V1-28",
+  "spans": [
+   [
+    1440,
+    1465
+   ]
+  ]
+ },
+ {
+  "op": "set",
+  "gid": "V1-28",
+  "field": "last_frame",
+  "value": 1492,
+  "evidence": "leaves left edge ~f1490."
+ },
+ {
+  "op": "set",
+  "gid": "V1-28",
+  "field": "confidence",
+  "value": "low",
+  "evidence": "origin BARAT seen; exit TIMUR inferred from speed continuity behind van; re-emergence at x~140 f1470 faint."
+ },
+ {
+  "op": "kf",
+  "gid": "V1-29",
+  "kf": [
+   [
+    1500,
+    1198,
+    392,
+    1232,
+    442
+   ],
+   [
+    1530,
+    1190,
+    390,
+    1224,
+    440
+   ],
+   [
+    1550,
+    1186,
+    388,
+    1220,
+    438
+   ]
+  ],
+  "evidence": "raw f1472-1550: rider (white helmet) slows to ~1 px/f: x1250 f1472, 1217 f1500, 1213 f1520-1550, y~420-440, standing figure at the end (maybe dismounted)."
+ },
+ {
+  "op": "set",
+  "gid": "V1-29",
+  "field": "last_frame",
+  "value": 1550,
+  "evidence": "still present at f1550 at x~1213 inside far-road/SELATAN band (y~410-440)."
+ },
+ {
+  "op": "set",
+  "gid": "V1-29",
+  "field": "exit_zone",
+  "value": "SELATAN",
+  "evidence": "bottom-centre (1213,~440) inside SELATAN polygon band (y 415-452 at x1210) at f1500-1550; it does not leave the zone."
+ },
+ {
+  "op": "kf",
+  "gid": "V1-30",
+  "kf": [
+   [
+    1472,
+    1348,
+    425,
+    1392,
+    485
+   ],
+   [
+    1488,
+    1330,
+    415,
+    1372,
+    478
+   ],
+   [
+    1504,
+    1310,
+    405,
+    1352,
+    468
+   ],
+   [
+    1512,
+    1300,
+    400,
+    1342,
+    465
+   ],
+   [
+    1530,
+    1290,
+    398,
+    1332,
+    462
+   ],
+   [
+    1550,
+    1280,
+    396,
+    1322,
+    460
+   ]
+  ],
+  "evidence": "raw f1424-1512 step 8 (x1000-1600): after hiding behind white box truck V1-27 (f1432-1468) the second rider re-emerges at x~1370,y~460 f1472 and drifts left slowly with V1-29 (x1350 f1488, 1330 f1504, ~1300 f1512). Old GT ended 'KOTAK' at f1430. Later positions f1530/1550 extrapolated."
+ },
+ {
+  "op": "occluded",
+  "gid": "V1-30",
+  "spans": [
+   [
+    1433,
+    1468
+   ]
+  ]
+ },
+ {
+  "op": "set",
+  "gid": "V1-30",
+  "field": "last_frame",
+  "value": 1550,
+  "evidence": "still riding/stopped near x~1300 at f1512; assumed to stay."
+ },
+ {
+  "op": "set",
+  "gid": "V1-30",
+  "field": "exit_zone",
+  "value": "SELATAN",
+  "evidence": "ground point (~1330,470) lies in the SELATAN polygon band (y 400-472 at x1340), borderline near its lower edge."
+ },
+ {
+  "op": "set",
+  "gid": "V1-30",
+  "field": "confidence",
+  "value": "low",
+  "evidence": "hidden f1433-1468 behind V1-27; final position borderline SELATAN/KOTAK."
+ },
+ {
+  "op": "set",
+  "gid": "V1-32",
+  "field": "confidence",
+  "value": "high",
+  "evidence": "raw f1400-1550 step25 (x1700-1920,y370-510, 3x): real motorbikes with riders (not pedestrians) emerging from behind the right-edge pillars at x~1840-1870,y392-438 (inside SELATAN hex) and creeping down-left to x~1780-1800,y~445-490 by f1550 (inside SELATAN band)."
+ },
+ {
+  "op": "set",
+  "gid": "V1-33",
+  "field": "confidence",
+  "value": "high",
+  "evidence": "second bike of the same pair (two bikes visible f1450-1550, x1790-1835); both stay in SELATAN to the end."
+ },
+ {
+  "op": "set",
+  "gid": "V1-35",
+  "field": "exit_zone",
+  "value": "KOTAK",
+  "evidence": "raw f1500-1550 (x0-1300): red/orange long tanker enters from the left edge (TIMUR) moving right; at f1550 its cab is at x~680,y~455 which is beyond the TIMUR polygon (x>666) = KOTAK, still moving right at video end."
+ },
+ {
+  "op": "set",
+  "gid": "V1-35",
+  "field": "confidence",
+  "value": "low",
+  "evidence": "origin TIMUR left edge seen f~1490-1500; end position KOTAK borderline (cab in KOTAK, body in TIMUR)."
+ }
+]

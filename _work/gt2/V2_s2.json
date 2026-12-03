@@ -1,0 +1,638 @@
+[
+ {
+  "key": "V2-s2-01",
+  "cls": "MP",
+  "first_frame": 390,
+  "last_frame": 545,
+  "segments": [
+   {
+    "cid": "C063",
+    "f_from": 390,
+    "f_to": 440
+   },
+   {
+    "cid": "C062",
+    "f_from": 445,
+    "f_to": 510
+   },
+   {
+    "cid": "C022",
+    "f_from": 515,
+    "f_to": 525
+   },
+   {
+    "cid": "C007",
+    "f_from": 530,
+    "f_to": 545
+   }
+  ],
+  "manual_kf": [],
+  "occluded": [],
+  "origin_zone": "KOTAK_AT_START",
+  "exit_zone": "TIMUR",
+  "confidence": "high",
+  "evidence": "f100-230 pickup already in KOTAK (x1000-1150) moving left; f390-545 tracked to TIMUR; slows and parks f~520-545 at x~165-330,y~250-365 (TIMUR). Parked afterwards (cands C007/C001 f550-805 static) = same vehicle, not recounted.",
+  "notes": "Counted once as MP per brief; tracking ends at 545 when it parks (brake lights)."
+ },
+ {
+  "key": "V2-s2-02",
+  "cls": "KS",
+  "first_frame": 390,
+  "last_frame": 590,
+  "segments": [
+   {
+    "cid": "C007",
+    "f_from": 390,
+    "f_to": 420
+   },
+   {
+    "cid": "C007",
+    "f_from": 435,
+    "f_to": 525
+   },
+   {
+    "cid": "C022",
+    "f_from": 535,
+    "f_to": 560
+   },
+   {
+    "cid": "C022",
+    "f_from": 575,
+    "f_to": 575
+   },
+   {
+    "cid": "C022",
+    "f_from": 585,
+    "f_to": 585
+   }
+  ],
+  "manual_kf": [
+   [
+    425,
+    639,
+    301,
+    884,
+    448
+   ],
+   [
+    430,
+    615,
+    292,
+    855,
+    435
+   ],
+   [
+    530,
+    182,
+    179,
+    352,
+    285
+   ],
+   [
+    565,
+    80,
+    145,
+    207,
+    236
+   ],
+   [
+    570,
+    58,
+    140,
+    188,
+    224
+   ],
+   [
+    580,
+    18,
+    131,
+    152,
+    212
+   ],
+   [
+    590,
+    0,
+    135,
+    45,
+    215
+   ]
+  ],
+  "occluded": [],
+  "origin_zone": "BARAT",
+  "exit_zone": "TIMUR",
+  "confidence": "high",
+  "evidence": "Back-traced: f230-390 mid-road right->left; f100-230 first appears at right edge behind BARAT poles ~f110-130 (O2 strip). Exit: f535-590 at left edge x~0-160 y~140-280 (TIMUR); last visible ~f590 (cut by left edge/behind signboard pole).",
+  "notes": "2-axle cab-over dump truck with orange load (KS). Candidate boxes C007/C022 used; f425/430 (tile-seam clipped x1=640), 530,565,570,580,590 manual."
+ },
+ {
+  "key": "V2-s2-03",
+  "cls": "MP",
+  "first_frame": 390,
+  "last_frame": 610,
+  "segments": [
+   {
+    "cid": "C014",
+    "f_from": 390,
+    "f_to": 425
+   },
+   {
+    "cid": "C008",
+    "f_from": 430,
+    "f_to": 450
+   },
+   {
+    "cid": "C008",
+    "f_from": 460,
+    "f_to": 460
+   },
+   {
+    "cid": "C063",
+    "f_from": 495,
+    "f_to": 510
+   },
+   {
+    "cid": "C014",
+    "f_from": 515,
+    "f_to": 545
+   },
+   {
+    "cid": "C014",
+    "f_from": 560,
+    "f_to": 580
+   }
+  ],
+  "manual_kf": [
+   [
+    455,
+    665,
+    402,
+    854,
+    506
+   ],
+   [
+    465,
+    616,
+    385,
+    799,
+    485
+   ],
+   [
+    470,
+    593,
+    376,
+    772,
+    475
+   ],
+   [
+    475,
+    568,
+    368,
+    744,
+    466
+   ],
+   [
+    480,
+    544,
+    360,
+    717,
+    455
+   ],
+   [
+    485,
+    520,
+    355,
+    689,
+    442
+   ],
+   [
+    490,
+    496,
+    358,
+    662,
+    430
+   ],
+   [
+    550,
+    220,
+    244,
+    328,
+    308
+   ],
+   [
+    555,
+    186,
+    236,
+    298,
+    293
+   ],
+   [
+    585,
+    38,
+    190,
+    150,
+    251
+   ],
+   [
+    590,
+    8,
+    187,
+    117,
+    243
+   ],
+   [
+    595,
+    0,
+    175,
+    85,
+    225
+   ],
+   [
+    600,
+    0,
+    172,
+    75,
+    222
+   ],
+   [
+    605,
+    0,
+    168,
+    50,
+    215
+   ],
+   [
+    610,
+    0,
+    170,
+    28,
+    205
+   ]
+  ],
+  "occluded": [],
+  "origin_zone": "BARAT",
+  "exit_zone": "TIMUR",
+  "confidence": "high",
+  "evidence": "Back-traced with dump truck (right edge behind BARAT poles ~f120-140, f150-230 following dump truck). Exit left edge TIMUR f595-610 (last visible f610 at x0-28).",
+  "notes": "White hatchback. C008 boxes clipped at tile seam x=640/800 (f455-490) -> manual widths. f595-610 partially cut by left edge."
+ },
+ {
+  "key": "V2-s2-04",
+  "cls": "TB",
+  "first_frame": 390,
+  "last_frame": 675,
+  "segments": [
+   {
+    "cid": "C001",
+    "f_from": 515,
+    "f_to": 515
+   },
+   {
+    "cid": "C001",
+    "f_from": 545,
+    "f_to": 555
+   },
+   {
+    "cid": "C007",
+    "f_from": 595,
+    "f_to": 625
+   }
+  ],
+  "manual_kf": [
+   [
+    390,
+    1275,
+    355,
+    1875,
+    700
+   ],
+   [
+    395,
+    1241,
+    350,
+    1841,
+    691
+   ],
+   [
+    400,
+    1208,
+    345,
+    1808,
+    682
+   ],
+   [
+    405,
+    1175,
+    340,
+    1775,
+    674
+   ],
+   [
+    410,
+    1142,
+    335,
+    1742,
+    665
+   ],
+   [
+    415,
+    1108,
+    330,
+    1708,
+    656
+   ],
+   [
+    420,
+    1075,
+    325,
+    1675,
+    648
+   ],
+   [
+    425,
+    1042,
+    320,
+    1642,
+    639
+   ],
+   [
+    430,
+    1013,
+    311,
+    1613,
+    622
+   ],
+   [
+    435,
+    982,
+    301,
+    1582,
+    610
+   ],
+   [
+    440,
+    951,
+    295,
+    1551,
+    625
+   ],
+   [
+    445,
+    924,
+    287,
+    1524,
+    598
+   ],
+   [
+    450,
+    897,
+    282,
+    1497,
+    579
+   ],
+   [
+    455,
+    863,
+    272,
+    1463,
+    564
+   ],
+   [
+    460,
+    833,
+    266,
+    1433,
+    551
+   ],
+   [
+    465,
+    797,
+    259,
+    1397,
+    536
+   ],
+   [
+    470,
+    773,
+    253,
+    1373,
+    528
+   ],
+   [
+    475,
+    736,
+    244,
+    1336,
+    510
+   ],
+   [
+    480,
+    708,
+    237,
+    1308,
+    498
+   ],
+   [
+    485,
+    677,
+    230,
+    1277,
+    482
+   ],
+   [
+    490,
+    648,
+    224,
+    1248,
+    477
+   ],
+   [
+    495,
+    618,
+    217,
+    1218,
+    469
+   ],
+   [
+    500,
+    589,
+    206,
+    1189,
+    454
+   ],
+   [
+    505,
+    562,
+    202,
+    1162,
+    440
+   ],
+   [
+    510,
+    534,
+    202,
+    972,
+    421
+   ],
+   [
+    520,
+    479,
+    202,
+    894,
+    415
+   ],
+   [
+    525,
+    451,
+    202,
+    855,
+    398
+   ],
+   [
+    530,
+    423,
+    201,
+    815,
+    388
+   ],
+   [
+    535,
+    396,
+    201,
+    777,
+    376
+   ],
+   [
+    540,
+    369,
+    201,
+    738,
+    365
+   ],
+   [
+    560,
+    269,
+    128,
+    600,
+    323
+   ],
+   [
+    565,
+    244,
+    124,
+    567,
+    316
+   ],
+   [
+    570,
+    223,
+    130,
+    526,
+    306
+   ],
+   [
+    575,
+    200,
+    117,
+    498,
+    298
+   ],
+   [
+    580,
+    178,
+    110,
+    475,
+    289
+   ],
+   [
+    585,
+    155,
+    105,
+    441,
+    279
+   ],
+   [
+    590,
+    137,
+    105,
+    412,
+    272
+   ],
+   [
+    630,
+    0,
+    66,
+    220,
+    215
+   ],
+   [
+    635,
+    0,
+    66,
+    198,
+    208
+   ],
+   [
+    640,
+    0,
+    66,
+    163,
+    202
+   ],
+   [
+    645,
+    0,
+    66,
+    154,
+    196
+   ],
+   [
+    650,
+    0,
+    65,
+    111,
+    189
+   ],
+   [
+    655,
+    0,
+    65,
+    85,
+    175
+   ],
+   [
+    660,
+    0,
+    65,
+    85,
+    170
+   ],
+   [
+    665,
+    0,
+    60,
+    67,
+    170
+   ],
+   [
+    670,
+    0,
+    65,
+    45,
+    160
+   ],
+   [
+    675,
+    0,
+    80,
+    22,
+    135
+   ]
+  ],
+  "occluded": [],
+  "origin_zone": "BARAT",
+  "exit_zone": "TIMUR",
+  "confidence": "high",
+  "evidence": "Enters at right edge (BARAT, behind poles) ~f315-335 (strip f300-360 x1500-1920): orange cab first at x~1800 f325. f390-675 crosses KOTAK to the left edge; trailer rear last visible f675 at x0-22 (TIMUR).",
+  "notes": "Orange tractor + tarp semi-trailer (>2 axles) = TB. Candidate boxes unreliable (clipped at x=1440 seam, wrong y1 f560-590) -> mostly manual boxes verified by overlay."
+ }
+]

@@ -1,0 +1,1077 @@
+[
+ {
+  "key": "V2-s3-01",
+  "cls": "SM",
+  "first_frame": 805,
+  "last_frame": 915,
+  "segments": [
+   {
+    "cid": "C083",
+    "f_from": 815,
+    "f_to": 815
+   },
+   {
+    "cid": "C085",
+    "f_from": 835,
+    "f_to": 835
+   },
+   {
+    "cid": "C084",
+    "f_from": 840,
+    "f_to": 840
+   },
+   {
+    "cid": "C086",
+    "f_from": 845,
+    "f_to": 845
+   },
+   {
+    "cid": "C087",
+    "f_from": 850,
+    "f_to": 850
+   },
+   {
+    "cid": "C088",
+    "f_from": 855,
+    "f_to": 855
+   },
+   {
+    "cid": "C089",
+    "f_from": 860,
+    "f_to": 860
+   },
+   {
+    "cid": "C090",
+    "f_from": 865,
+    "f_to": 865
+   }
+  ],
+  "manual_kf": [
+   [
+    805,
+    1850,
+    800,
+    1920,
+    890
+   ],
+   [
+    810,
+    1605,
+    705,
+    1775,
+    825
+   ],
+   [
+    820,
+    1320,
+    585,
+    1430,
+    690
+   ],
+   [
+    825,
+    1225,
+    545,
+    1335,
+    640
+   ],
+   [
+    830,
+    1022,
+    500,
+    1130,
+    584
+   ],
+   [
+    870,
+    382,
+    290,
+    432,
+    350
+   ],
+   [
+    875,
+    335,
+    275,
+    378,
+    340
+   ],
+   [
+    880,
+    280,
+    255,
+    335,
+    315
+   ],
+   [
+    885,
+    235,
+    240,
+    285,
+    300
+   ],
+   [
+    890,
+    190,
+    225,
+    240,
+    285
+   ],
+   [
+    895,
+    135,
+    205,
+    185,
+    265
+   ],
+   [
+    900,
+    100,
+    195,
+    140,
+    255
+   ],
+   [
+    905,
+    55,
+    180,
+    110,
+    245
+   ],
+   [
+    910,
+    25,
+    175,
+    65,
+    225
+   ],
+   [
+    915,
+    0,
+    170,
+    25,
+    210
+   ]
+  ],
+  "occluded": [],
+  "origin_zone": "BARAT",
+  "exit_zone": "TIMUR",
+  "confidence": "high",
+  "evidence": "Sweeps D/B f770-800 empty; first pixels at right edge behind gate pillars f803-805 (x1850-1920,y800-890); traced every 5 f across KOTAK, behind black board f820-828, behind parked pickup f880-890, behind shop sign/pole f905-912, leaves left edge ~f916 (3x crops f912-924: gone). Bottom-centre in TIMUR from f870.",
+  "notes": "2 riders (helmet + orange-jacket pillion). C083/C085-C090 boxes ok; C084@825 box is wrong (includes board) so manual used. f905-910 partly hidden by sign/pole."
+ },
+ {
+  "key": "V2-s3-02",
+  "cls": "SM",
+  "first_frame": 865,
+  "last_frame": 1180,
+  "segments": [
+   {
+    "cid": "C099",
+    "f_from": 1125,
+    "f_to": 1140
+   },
+   {
+    "cid": "C099",
+    "f_from": 1155,
+    "f_to": 1180
+   }
+  ],
+  "manual_kf": [
+   [
+    865,
+    1162,
+    330,
+    1180,
+    360
+   ],
+   [
+    870,
+    1163,
+    329,
+    1181,
+    361
+   ],
+   [
+    875,
+    1164,
+    328,
+    1182,
+    361
+   ],
+   [
+    880,
+    1165,
+    327,
+    1183,
+    362
+   ],
+   [
+    885,
+    1166,
+    326,
+    1184,
+    362
+   ],
+   [
+    890,
+    1167,
+    326,
+    1184,
+    363
+   ],
+   [
+    895,
+    1168,
+    325,
+    1185,
+    364
+   ],
+   [
+    900,
+    1169,
+    324,
+    1186,
+    364
+   ],
+   [
+    905,
+    1170,
+    323,
+    1187,
+    365
+   ],
+   [
+    910,
+    1166,
+    323,
+    1186,
+    366
+   ],
+   [
+    915,
+    1162,
+    323,
+    1184,
+    368
+   ],
+   [
+    920,
+    1158,
+    322,
+    1183,
+    369
+   ],
+   [
+    925,
+    1154,
+    322,
+    1181,
+    371
+   ],
+   [
+    930,
+    1150,
+    322,
+    1180,
+    372
+   ],
+   [
+    935,
+    1149,
+    322,
+    1179,
+    372
+   ],
+   [
+    940,
+    1149,
+    322,
+    1177,
+    372
+   ],
+   [
+    945,
+    1148,
+    322,
+    1176,
+    372
+   ],
+   [
+    950,
+    1143,
+    323,
+    1173,
+    372
+   ],
+   [
+    955,
+    1138,
+    323,
+    1170,
+    372
+   ],
+   [
+    960,
+    1132,
+    324,
+    1168,
+    372
+   ],
+   [
+    965,
+    1127,
+    324,
+    1165,
+    372
+   ],
+   [
+    970,
+    1122,
+    325,
+    1162,
+    372
+   ],
+   [
+    975,
+    1120,
+    328,
+    1158,
+    372
+   ],
+   [
+    980,
+    1118,
+    330,
+    1155,
+    372
+   ],
+   [
+    985,
+    1115,
+    329,
+    1148,
+    373
+   ],
+   [
+    990,
+    1112,
+    328,
+    1140,
+    374
+   ],
+   [
+    995,
+    1112,
+    330,
+    1139,
+    375
+   ],
+   [
+    1000,
+    1112,
+    332,
+    1138,
+    376
+   ],
+   [
+    1005,
+    1112,
+    333,
+    1137,
+    376
+   ],
+   [
+    1010,
+    1112,
+    335,
+    1136,
+    377
+   ],
+   [
+    1015,
+    1112,
+    335,
+    1134,
+    378
+   ],
+   [
+    1020,
+    1113,
+    335,
+    1133,
+    380
+   ],
+   [
+    1025,
+    1113,
+    336,
+    1134,
+    382
+   ],
+   [
+    1030,
+    1113,
+    338,
+    1135,
+    384
+   ],
+   [
+    1035,
+    1113,
+    339,
+    1136,
+    386
+   ],
+   [
+    1040,
+    1113,
+    340,
+    1137,
+    388
+   ],
+   [
+    1045,
+    1116,
+    341,
+    1138,
+    389
+   ],
+   [
+    1050,
+    1118,
+    342,
+    1138,
+    390
+   ],
+   [
+    1055,
+    1118,
+    346,
+    1140,
+    392
+   ],
+   [
+    1060,
+    1118,
+    350,
+    1141,
+    393
+   ],
+   [
+    1115,
+    1165,
+    372,
+    1195,
+    430
+   ],
+   [
+    1120,
+    1163,
+    385,
+    1198,
+    432
+   ],
+   [
+    1145,
+    1203,
+    411,
+    1243,
+    452
+   ],
+   [
+    1150,
+    1210,
+    412,
+    1250,
+    455
+   ]
+  ],
+  "occluded": [
+   [
+    1065,
+    1112
+   ]
+  ],
+  "origin_zone": "SELATAN",
+  "exit_zone": "BARAT",
+  "confidence": "high",
+  "evidence": "3x crops f850-905: nothing at gate before f860; rider (helmet, light top, red tail-lamp) emerges from yard gate behind concrete block at (1170,340) f860-865, loiters/creeps left to x~1115 by f1010, faces camera f1020-1060 (C006/C093 boxes include the block, manual used). Hidden behind yellow cab+trailer f1065-1112 (2x crops f1085-1114). Re-emerges at trailer rear f1114-1115 (C116) at x~1170 and creeps right; ride to BARAT edge at ~f1265 verified (strip f1190-1280).",
+  "notes": "Exit beyond range (BARAT ~f1266). Slow moving; class SM (red tail-lamp bike). C116 f1110-1135 is a duplicate of same rider; C099 f1125+ is this rider (C099 f1115 is the white scooter of V2-s3-03)."
+ },
+ {
+  "key": "V2-s3-03",
+  "cls": "SM",
+  "first_frame": 1015,
+  "last_frame": 1140,
+  "segments": [
+   {
+    "cid": "C105",
+    "f_from": 1060,
+    "f_to": 1060
+   },
+   {
+    "cid": "C107",
+    "f_from": 1070,
+    "f_to": 1070
+   },
+   {
+    "cid": "C108",
+    "f_from": 1075,
+    "f_to": 1075
+   },
+   {
+    "cid": "C109",
+    "f_from": 1080,
+    "f_to": 1080
+   },
+   {
+    "cid": "C110",
+    "f_from": 1085,
+    "f_to": 1085
+   },
+   {
+    "cid": "C120",
+    "f_from": 1120,
+    "f_to": 1120
+   },
+   {
+    "cid": "C122",
+    "f_from": 1125,
+    "f_to": 1125
+   }
+  ],
+  "manual_kf": [
+   [
+    1015,
+    0,
+    122,
+    22,
+    160
+   ],
+   [
+    1020,
+    28,
+    128,
+    50,
+    162
+   ],
+   [
+    1025,
+    54,
+    134,
+    82,
+    172
+   ],
+   [
+    1030,
+    94,
+    142,
+    116,
+    178
+   ],
+   [
+    1035,
+    128,
+    158,
+    154,
+    192
+   ],
+   [
+    1040,
+    164,
+    168,
+    194,
+    206
+   ],
+   [
+    1045,
+    208,
+    178,
+    234,
+    212
+   ],
+   [
+    1050,
+    254,
+    194,
+    276,
+    226
+   ],
+   [
+    1055,
+    296,
+    194,
+    322,
+    238
+   ],
+   [
+    1065,
+    390,
+    232,
+    428,
+    272
+   ],
+   [
+    1115,
+    1138,
+    447,
+    1210,
+    501
+   ],
+   [
+    1130,
+    1545,
+    540,
+    1635,
+    625
+   ],
+   [
+    1135,
+    1688,
+    575,
+    1794,
+    669
+   ],
+   [
+    1140,
+    1850,
+    640,
+    1920,
+    720
+   ]
+  ],
+  "occluded": [
+   [
+    1090,
+    1112
+   ],
+   [
+    1130,
+    1130
+   ]
+  ],
+  "origin_zone": "TIMUR",
+  "exit_zone": "BARAT",
+  "confidence": "high",
+  "evidence": "4x crops f1010-1030: nothing at left edge f1010; bike (white back-rest, dark rider) enters at x=0,y~140 at f1014 on far road; tracked every 5 f to x~690 f1088, hidden behind yellow tractor cab f1091-1112, re-emerges at trailer rear f1114 (1138,447) moving right (not the gate rider), hidden behind red box truck f1130, reappears f1135 at (1740,620) and disappears behind right gate pillars ~f1140 inside BARAT.",
+  "notes": "C122 f1145-1190 (1416,469,1440,508) is a static object, not this bike. Exit BARAT behind gate pillars. The 1090-1112 occlusion link is by speed/geometry continuity (far-road slope, ~11-23 px/f) - the only bike emerging from the trailer rear."
+ },
+ {
+  "key": "V2-s3-04",
+  "cls": "SM",
+  "first_frame": 1016,
+  "last_frame": 1110,
+  "segments": [
+   {
+    "cid": "C096",
+    "f_from": 1020,
+    "f_to": 1040
+   },
+   {
+    "cid": "C100",
+    "f_from": 1045,
+    "f_to": 1050
+   },
+   {
+    "cid": "C100",
+    "f_from": 1060,
+    "f_to": 1065
+   }
+  ],
+  "manual_kf": [
+   [
+    1016,
+    0,
+    705,
+    135,
+    790
+   ],
+   [
+    1055,
+    810,
+    712,
+    975,
+    820
+   ],
+   [
+    1070,
+    1060,
+    715,
+    1195,
+    860
+   ],
+   [
+    1075,
+    1145,
+    755,
+    1300,
+    868
+   ],
+   [
+    1080,
+    1280,
+    725,
+    1385,
+    845
+   ],
+   [
+    1085,
+    1290,
+    720,
+    1455,
+    852
+   ],
+   [
+    1090,
+    1365,
+    735,
+    1530,
+    872
+   ],
+   [
+    1095,
+    1441,
+    770,
+    1586,
+    880
+   ],
+   [
+    1100,
+    1520,
+    760,
+    1680,
+    890
+   ],
+   [
+    1105,
+    1585,
+    765,
+    1740,
+    892
+   ],
+   [
+    1110,
+    1690,
+    790,
+    1775,
+    892
+   ]
+  ],
+  "occluded": [],
+  "origin_zone": "UTARA",
+  "exit_zone": "BARAT",
+  "confidence": "high",
+  "evidence": "3x crops f1004-1020: tree foliage at bottom-left hides road; f1012 empty, scooter (dark rider, white front shield) visible f1016 at x0-135,y705-790 (UTARA). Tracked every 5 f along bottom road, visible through fence f1040-1085, to the right; D strips f1085-1110 show it at (1690-1775,790-892) behind gate pillars, gone f1112+.",
+  "notes": "C113/C114 at f1095 are two halves of this scooter. Old-GT time ~f1105 for BARAT exit confirmed (f1105-1110). Bottom-centre crosses into BARAT ~f1108."
+ },
+ {
+  "key": "V2-s3-05",
+  "cls": "TB",
+  "first_frame": 1025,
+  "last_frame": 1180,
+  "segments": [],
+  "manual_kf": [
+   [
+    1025,
+    1895,
+    640,
+    1920,
+    740
+   ],
+   [
+    1030,
+    1710,
+    530,
+    1920,
+    740
+   ],
+   [
+    1035,
+    1594,
+    525,
+    1920,
+    690
+   ],
+   [
+    1040,
+    1480,
+    495,
+    1920,
+    665
+   ],
+   [
+    1045,
+    1372,
+    462,
+    1920,
+    640
+   ],
+   [
+    1050,
+    1278,
+    430,
+    1920,
+    630
+   ],
+   [
+    1055,
+    1186,
+    400,
+    1920,
+    640
+   ],
+   [
+    1060,
+    1104,
+    376,
+    1920,
+    625
+   ],
+   [
+    1065,
+    1026,
+    350,
+    1920,
+    615
+   ],
+   [
+    1070,
+    954,
+    330,
+    1920,
+    610
+   ],
+   [
+    1075,
+    886,
+    312,
+    1920,
+    600
+   ],
+   [
+    1080,
+    822,
+    295,
+    1920,
+    600
+   ],
+   [
+    1085,
+    770,
+    280,
+    1750,
+    610
+   ],
+   [
+    1090,
+    722,
+    266,
+    1625,
+    590
+   ],
+   [
+    1095,
+    671,
+    252,
+    1500,
+    570
+   ],
+   [
+    1100,
+    610,
+    238,
+    1388,
+    545
+   ],
+   [
+    1105,
+    572,
+    224,
+    1330,
+    470
+   ],
+   [
+    1110,
+    504,
+    198,
+    1238,
+    430
+   ],
+   [
+    1115,
+    468,
+    188,
+    1160,
+    415
+   ],
+   [
+    1120,
+    430,
+    178,
+    1082,
+    395
+   ],
+   [
+    1125,
+    388,
+    165,
+    1012,
+    372
+   ],
+   [
+    1130,
+    340,
+    152,
+    950,
+    350
+   ],
+   [
+    1135,
+    300,
+    148,
+    880,
+    350
+   ],
+   [
+    1140,
+    265,
+    140,
+    820,
+    360
+   ],
+   [
+    1145,
+    232,
+    133,
+    765,
+    370
+   ],
+   [
+    1150,
+    200,
+    126,
+    712,
+    385
+   ],
+   [
+    1155,
+    172,
+    120,
+    665,
+    362
+   ],
+   [
+    1160,
+    146,
+    114,
+    610,
+    345
+   ],
+   [
+    1165,
+    122,
+    108,
+    562,
+    338
+   ],
+   [
+    1170,
+    100,
+    102,
+    516,
+    332
+   ],
+   [
+    1175,
+    65,
+    103,
+    476,
+    322
+   ],
+   [
+    1180,
+    30,
+    104,
+    436,
+    312
+   ]
+  ],
+  "occluded": [],
+  "origin_zone": "BARAT",
+  "exit_zone": "TIMUR",
+  "confidence": "high",
+  "evidence": "2x crops f1020-1036: yellow cab first appears behind right gate pillars f1024 (x>1900,y650-750), cab fully in at f1036; D strips f1015-1040. Followed past f1180 (cab at x~30): e1/e2 strips f1185-1250 show cab leaving left edge ~f1190, trailer rear x~200 f1215, gone by ~f1245 (TIMUR left edge).",
+  "notes": "Yellow tractor + long box semi-trailer (3-axle rear bogie visible f1105-1130) => TB. Candidates C098/C101/C102/C103/C104/C128 are fragments with jumping boxes, so only manual boxes (right edge cut by gate pillars/frame until f1085; yellow-mask + visual anchors, +-30px)."
+ },
+ {
+  "key": "V2-s3-06",
+  "cls": "KS",
+  "first_frame": 1110,
+  "last_frame": 1180,
+  "segments": [
+   {
+    "cid": "C119",
+    "f_from": 1125,
+    "f_to": 1160
+   }
+  ],
+  "manual_kf": [
+   [
+    1110,
+    1880,
+    670,
+    1920,
+    760
+   ],
+   [
+    1115,
+    1690,
+    590,
+    1920,
+    740
+   ],
+   [
+    1120,
+    1584,
+    560,
+    1920,
+    700
+   ],
+   [
+    1165,
+    785,
+    325,
+    965,
+    480
+   ],
+   [
+    1170,
+    730,
+    320,
+    960,
+    460
+   ],
+   [
+    1175,
+    674,
+    310,
+    886,
+    440
+   ],
+   [
+    1180,
+    626,
+    310,
+    820,
+    420
+   ]
+  ],
+  "occluded": [],
+  "origin_zone": "BARAT",
+  "exit_zone": "TIMUR",
+  "confidence": "low",
+  "evidence": "2x crops f1108-1122: red cab first visible f1110 behind right gate pillars (x1880+,y~700), no truck there f1100-1108; whole truck in view by f1122, crosses KOTAK to the left; e1/e2 strips f1185-1250 follow it to the left edge (exit ~f1250, TIMUR).",
+  "notes": "Class KS vs MP uncertain: white box body taller than red cab, ~7 m long (about half the yellow trailer length at similar depth), 2 axles, 6-wheel engkel-type (Colt Diesel/Canter/Dutro) proportions; dual rear tyres not resolvable due to motion blur. MP only if it is a light 4-wheel L300-class box."
+ }
+]

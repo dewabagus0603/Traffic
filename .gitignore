@@ -2,3 +2,8 @@
 __pycache__/
 *.pyc
 *.part
+
+# derived (regenerate via src/build_dataset.py)
+datasets/
+# duplicate of best.pt, >90MB
+runs/**/weights/last.pt
