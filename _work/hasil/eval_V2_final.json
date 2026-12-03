@@ -1,0 +1,326 @@
+{
+ "summary": {
+  "video": "V2",
+  "weights": "models/pkji_final.pt",
+  "n_gt": 18,
+  "L1_correct": 17,
+  "L2_gt": 14,
+  "L2_correct": 8,
+  "L2_nonL2_correct": 4,
+  "false_tracks": 0,
+  "L2_counts": {
+   "KS-BARAT": 1,
+   "MP-BARAT": 1,
+   "SM-BARAT": 2,
+   "SM-SELATAN": 1,
+   "SM-TIMUR": 1,
+   "SM-UTARA": 1,
+   "TB-BARAT": 2,
+   "TB-TIMUR": 1
+  },
+  "L1_counts": {
+   "MP": 4,
+   "TB": 6,
+   "SM": 6,
+   "KS": 3
+  }
+ },
+ "per_vehicle": [
+  {
+   "gid": "V2-01",
+   "gt_cls": "MP",
+   "pred_cls": "MP",
+   "track": 1,
+   "tracks": [
+    1
+   ],
+   "L1_ok": true,
+   "gt_origin": "KOTAK_AT_START",
+   "gt_exit": "TIMUR",
+   "pred_origin": null,
+   "pred_exited": false,
+   "L2_in_gt": false,
+   "L2_ok": true
+  },
+  {
+   "gid": "V2-02",
+   "gt_cls": "TB",
+   "pred_cls": "TB",
+   "track": 16,
+   "tracks": [
+    2,
+    16
+   ],
+   "L1_ok": true,
+   "gt_origin": "KOTAK_AT_START",
+   "gt_exit": "SELATAN",
+   "pred_origin": null,
+   "pred_exited": false,
+   "L2_in_gt": false,
+   "L2_ok": true
+  },
+  {
+   "gid": "V2-03",
+   "gt_cls": "TB",
+   "pred_cls": "TB",
+   "track": 3,
+   "tracks": [
+    3
+   ],
+   "L1_ok": true,
+   "gt_origin": "UTARA",
+   "gt_exit": "STILL_IN_ZONE",
+   "pred_origin": "UTARA",
+   "pred_exited": false,
+   "L2_in_gt": false,
+   "L2_ok": true
+  },
+  {
+   "gid": "V2-04",
+   "gt_cls": "MP",
+   "pred_cls": "MP",
+   "track": 4,
+   "tracks": [
+    4
+   ],
+   "L1_ok": true,
+   "gt_origin": "SELATAN",
+   "gt_exit": "TIMUR",
+   "pred_origin": "TIMUR",
+   "pred_exited": false,
+   "L2_in_gt": true,
+   "L2_ok": false
+  },
+  {
+   "gid": "V2-05",
+   "gt_cls": "SM",
+   "pred_cls": "SM",
+   "track": 5,
+   "tracks": [
+    5
+   ],
+   "L1_ok": true,
+   "gt_origin": "SELATAN",
+   "gt_exit": "TIMUR",
+   "pred_origin": "TIMUR",
+   "pred_exited": false,
+   "L2_in_gt": true,
+   "L2_ok": false
+  },
+  {
+   "gid": "V2-06",
+   "gt_cls": "KS",
+   "pred_cls": "KS",
+   "track": 6,
+   "tracks": [
+    6,
+    9
+   ],
+   "L1_ok": true,
+   "gt_origin": "BARAT",
+   "gt_exit": "TIMUR",
+   "pred_origin": "BARAT",
+   "pred_exited": true,
+   "L2_in_gt": true,
+   "L2_ok": true
+  },
+  {
+   "gid": "V2-07",
+   "gt_cls": "MP",
+   "pred_cls": "MP",
+   "track": 9,
+   "tracks": [
+    9,
+    6
+   ],
+   "L1_ok": true,
+   "gt_origin": "BARAT",
+   "gt_exit": "TIMUR",
+   "pred_origin": "BARAT",
+   "pred_exited": true,
+   "L2_in_gt": true,
+   "L2_ok": true
+  },
+  {
+   "gid": "V2-08",
+   "gt_cls": "MP",
+   "pred_cls": "MP",
+   "track": 12,
+   "tracks": [
+    12
+   ],
+   "L1_ok": true,
+   "gt_origin": "SELATAN",
+   "gt_exit": "STILL_IN_ZONE",
+   "pred_origin": "SELATAN",
+   "pred_exited": false,
+   "L2_in_gt": false,
+   "L2_ok": true
+  },
+  {
+   "gid": "V2-09",
+   "gt_cls": "TB",
+   "pred_cls": "TB",
+   "track": 17,
+   "tracks": [
+    17
+   ],
+   "L1_ok": true,
+   "gt_origin": "BARAT",
+   "gt_exit": "TIMUR",
+   "pred_origin": "BARAT",
+   "pred_exited": true,
+   "L2_in_gt": true,
+   "L2_ok": true
+  },
+  {
+   "gid": "V2-10",
+   "gt_cls": "SM",
+   "pred_cls": "SM",
+   "track": 22,
+   "tracks": [
+    22
+   ],
+   "L1_ok": true,
+   "gt_origin": "BARAT",
+   "gt_exit": "TIMUR",
+   "pred_origin": "BARAT",
+   "pred_exited": true,
+   "L2_in_gt": true,
+   "L2_ok": true
+  },
+  {
+   "gid": "V2-11",
+   "gt_cls": "SM",
+   "pred_cls": "SM",
+   "track": 23,
+   "tracks": [
+    23,
+    45
+   ],
+   "L1_ok": true,
+   "gt_origin": "SELATAN",
+   "gt_exit": "BARAT",
+   "pred_origin": "SELATAN",
+   "pred_exited": false,
+   "L2_in_gt": true,
+   "L2_ok": false
+  },
+  {
+   "gid": "V2-12",
+   "gt_cls": "SM",
+   "pred_cls": "SM",
+   "track": 31,
+   "tracks": [
+    31
+   ],
+   "L1_ok": true,
+   "gt_origin": "TIMUR",
+   "gt_exit": "BARAT",
+   "pred_origin": "TIMUR",
+   "pred_exited": true,
+   "L2_in_gt": true,
+   "L2_ok": true
+  },
+  {
+   "gid": "V2-13",
+   "gt_cls": "SM",
+   "pred_cls": "KS",
+   "track": 38,
+   "tracks": [
+    32,
+    38
+   ],
+   "L1_ok": false,
+   "gt_origin": "UTARA",
+   "gt_exit": "BARAT",
+   "pred_origin": null,
+   "pred_exited": false,
+   "L2_in_gt": true,
+   "L2_ok": false
+  },
+  {
+   "gid": "V2-14",
+   "gt_cls": "TB",
+   "pred_cls": "TB",
+   "track": 34,
+   "tracks": [
+    34
+   ],
+   "L1_ok": true,
+   "gt_origin": "BARAT",
+   "gt_exit": "TIMUR",
+   "pred_origin": "BARAT",
+   "pred_exited": true,
+   "L2_in_gt": true,
+   "L2_ok": true
+  },
+  {
+   "gid": "V2-15",
+   "gt_cls": "KS",
+   "pred_cls": "KS",
+   "track": 38,
+   "tracks": [
+    38
+   ],
+   "L1_ok": true,
+   "gt_origin": "BARAT",
+   "gt_exit": "TIMUR",
+   "pred_origin": null,
+   "pred_exited": false,
+   "L2_in_gt": true,
+   "L2_ok": false
+  },
+  {
+   "gid": "V2-16",
+   "gt_cls": "SM",
+   "pred_cls": "SM",
+   "track": 50,
+   "tracks": [
+    50
+   ],
+   "L1_ok": true,
+   "gt_origin": "BARAT",
+   "gt_exit": "TIMUR",
+   "pred_origin": "BARAT",
+   "pred_exited": true,
+   "L2_in_gt": true,
+   "L2_ok": true
+  },
+  {
+   "gid": "V2-17",
+   "gt_cls": "KS",
+   "pred_cls": "KS",
+   "track": 45,
+   "tracks": [
+    45,
+    55
+   ],
+   "L1_ok": true,
+   "gt_origin": "BARAT",
+   "gt_exit": "TIMUR",
+   "pred_origin": "SELATAN",
+   "pred_exited": true,
+   "L2_in_gt": true,
+   "L2_ok": false
+  },
+  {
+   "gid": "V2-18",
+   "gt_cls": "TB",
+   "pred_cls": "TB",
+   "track": 55,
+   "tracks": [
+    55,
+    45
+   ],
+   "L1_ok": true,
+   "gt_origin": "TIMUR",
+   "gt_exit": "KOTAK",
+   "pred_origin": "TIMUR",
+   "pred_exited": true,
+   "L2_in_gt": true,
+   "L2_ok": true
+  }
+ ],
+ "false_tracks": []
+}

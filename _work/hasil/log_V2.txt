@@ -1,0 +1,8 @@
+WARNING NMS time limit 2.050s exceeded
+{"video": "V2", "weights": "models/pkji_final.pt", "n_gt": 18, "L1_correct": 17, "L2_gt": 14, "L2_correct": 8, "L2_nonL2_correct": 4, "false_tracks": 0, "L2_counts": {"KS-BARAT": 1, "MP-BARAT": 1, "SM-BARAT": 2, "SM-SELATAN": 1, "SM-TIMUR": 1, "SM-UTARA": 1, "TB-BARAT": 2, "TB-TIMUR": 1}, "L1_counts": {"MP": 4, "TB": 6, "SM": 6, "KS": 3}}
+ERR {'gid': 'V2-04', 'gt_cls': 'MP', 'pred_cls': 'MP', 'track': 4, 'tracks': [4], 'L1_ok': True, 'gt_origin': 'SELATAN', 'gt_exit': 'TIMUR', 'pred_origin': 'TIMUR', 'pred_exited': False, 'L2_in_gt': True, 'L2_ok': False}
+ERR {'gid': 'V2-05', 'gt_cls': 'SM', 'pred_cls': 'SM', 'track': 5, 'tracks': [5], 'L1_ok': True, 'gt_origin': 'SELATAN', 'gt_exit': 'TIMUR', 'pred_origin': 'TIMUR', 'pred_exited': False, 'L2_in_gt': True, 'L2_ok': False}
+ERR {'gid': 'V2-11', 'gt_cls': 'SM', 'pred_cls': 'SM', 'track': 23, 'tracks': [23, 45], 'L1_ok': True, 'gt_origin': 'SELATAN', 'gt_exit': 'BARAT', 'pred_origin': 'SELATAN', 'pred_exited': False, 'L2_in_gt': True, 'L2_ok': False}
+ERR {'gid': 'V2-13', 'gt_cls': 'SM', 'pred_cls': 'KS', 'track': 38, 'tracks': [32, 38], 'L1_ok': False, 'gt_origin': 'UTARA', 'gt_exit': 'BARAT', 'pred_origin': None, 'pred_exited': False, 'L2_in_gt': True, 'L2_ok': False}
+ERR {'gid': 'V2-15', 'gt_cls': 'KS', 'pred_cls': 'KS', 'track': 38, 'tracks': [38], 'L1_ok': True, 'gt_origin': 'BARAT', 'gt_exit': 'TIMUR', 'pred_origin': None, 'pred_exited': False, 'L2_in_gt': True, 'L2_ok': False}
+ERR {'gid': 'V2-17', 'gt_cls': 'KS', 'pred_cls': 'KS', 'track': 45, 'tracks': [45, 55], 'L1_ok': True, 'gt_origin': 'BARAT', 'gt_exit': 'TIMUR', 'pred_origin': 'SELATAN', 'pred_exited': True, 'L2_in_gt': True, 'L2_ok': False}

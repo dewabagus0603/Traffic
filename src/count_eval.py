@@ -26,8 +26,23 @@ for i, r in enumerate(m.track(W + f'videos/{vid}.mp4', stream=True, device=0, ha
     fr = r.orig_img.copy(); b = r.boxes
     if b.id is not None:
         for xyxy, c, cf, tid in zip(b.xyxy.tolist(), b.cls.tolist(), b.conf.tolist(), b.id.int().tolist()):
-            t = T[tid]; t['votes'][int(c)] += cf; t['boxes'][i] = xyxy
-            x, y = (xyxy[0] + xyxy[2]) / 2, xyxy[3]; t['pts'].append((i, x, y))
+            x, y = (xyxy[0] + xyxy[2]) / 2, xyxy[3]
+            if tid not in T:
+                # track stitching: new ID inherits a recently-lost nearby track (occlusion / ID switch)
+                best, bd = None, 1e9; w = xyxy[2] - xyxy[0]
+                for o in {id(v): v for v in T.values()}.values():
+                    if not o['pts'] or o.get('live') == i: continue
+                    lf, lx, ly = o['pts'][-1]; gap = i - lf
+                    if not (1 <= gap <= 75): continue
+                    if len(o['pts']) >= 6:
+                        f0, x0, y0 = o['pts'][-6]; vx, vy = (lx - x0) / max(1, lf - f0), (ly - y0) / max(1, lf - f0)
+                    else: vx = vy = 0
+                    d = np.hypot(x - (lx + vx * min(gap, 30)), y - (ly + vy * min(gap, 30)))
+                    if d < max(120, 1.2 * w) and d < bd: best, bd = o, d
+                if best is not None: T[tid] = best
+                else: T[tid]['rep'] = tid
+            t = T[tid]; t['live'] = i; t['votes'][int(c)] += cf; t['boxes'][i] = xyxy
+            t['pts'].append((i, x, y))
             z = zone(x, y)
             if z is None: continue
             if t['zone'] is None:
@@ -42,7 +57,8 @@ for i, r in enumerate(m.track(W + f'videos/{vid}.mp4', stream=True, device=0, ha
                     if z in ARMS and t['origin'] and z != t['origin']: t['exit_to'] = z
             else: t['cand'], t['ccount'] = None, 0
     # moving-track L1 count (>=60 px path) and L2 count on origin exit
-    for tid, t in T.items():
+    for t in {id(v): v for v in T.values()}.values():
+        tid = t['rep']
         if tid not in counted_L1 and len(t['pts']) > 10:
             p = np.array([q[1:] for q in t['pts']]); 
             if np.linalg.norm(p.max(0) - p.min(0)) > 60: counted_L1[tid] = i
